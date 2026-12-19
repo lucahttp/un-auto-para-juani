@@ -11,7 +11,7 @@ Investigación de mercado para elegir un auto usado confiable por **menos de $11
 - **SUV, familiares, pickups y chinas:** qué hay realmente ≤ $11M (EcoSport 2.0 manual, Duster 1.6 manual, Spin, Suran) y qué conviene evitar (Chery Tiggo, Tucson CRDi, Kia Sportage vieja, Lancer CVT, furgones y pickups como primer auto).
 - **Confiabilidad:** fallas comunes y versiones a evitar según Reddit, grupos públicos de Facebook y fuentes técnicas (Powershift, THP, AL4, i-Motion, Dualogic, correa bañada en aceite, caja 6T40 del Cruze, etc.).
 - **Seguridad:** resultados de Latin NCAP y equipamiento real (airbags, ESP) por versión y año en Argentina.
-- **Automático o manual:** opciones automáticas reales ≤ $11M (Prisma LTZ AT6, Corolla 4AT, Versa 4AT, Sonic AT, Cruze LTZ AT) y qué evitar.
+- **Automático o manual:** opciones automáticas reales ≤ $11M (Cruze 1.8 LTZ AT 2013, Prisma LTZ AT6 2014, Corolla 4AT, Versa 4AT, Sonic AT) y qué evitar. El Cruze LTZ gana en seguridad y confort, pero exige revisar la caja 6T40, la refrigeración y el recall de Takata; el Prisma es más simple y barato de mantener.
 - **Costos:** seguro, patente, VTV, transferencia, service, combustible y caja automática.
 - **Avisos reales:** 81 publicaciones relevadas con navegador el 19/12/2026 en MercadoLibre, Facebook Marketplace, Autocosmos, Kavak y deRuedas, incluyendo alertas por anticipos, deudas, caja rota o kilometraje extremo.
 
