@@ -64,6 +64,12 @@ def main():
                 d[extra_key] = d.get(extra_key, []) + extra
             else:
                 d[extra_key] = extra
+    amp_path = ROOT / "datos" / "avisos_ampliados.json"
+    avisos_ampliados = json.loads(amp_path.read_text(encoding="utf-8")) if amp_path.exists() else []
+    csv_avisos = list(d.get("avisos", [])) + list(avisos_ampliados)
+    radar_path = ROOT / "datos" / "radar_html.txt"
+    if radar_path.exists():
+        d["radar_html"] = radar_path.read_text(encoding="utf-8")
     P = d.get("portada", {})
     stats = "".join(
         f'<div class="stat"><div class="stat-v">{esc(s.get("valor"))}</div><div class="stat-l">{esc(s.get("label"))}</div></div>'
@@ -357,8 +363,9 @@ def main():
 
     # ---- TOC ----
     auto_html = d.get("automaticos_html", "")
-    secciones = [("veredicto", "Veredicto"), ("favoritos", "Los 5 favoritos"), ("mercado", "Mercado"), ("avisos", "Avisos"), ("confiabilidad", "Confiabilidad"), ("seguridad", "Seguridad"), ("alternativas", "Alternativas"), ("automaticos", "Automático"), ("costos", "Costos"), ("checklist", "Checklist"), ("fuentes", "Fuentes")]
-    secciones = [(i, t) for i, t in secciones if f'id="{i}"' in (veredicto_html + favoritos_html + chart_html + avisos_html + conf_html + safe_html + alt_html + auto_html + cost_html + checklist_html + fuentes_html)]
+    radar_html = d.get("radar_html", "")
+    secciones = [("veredicto", "Veredicto"), ("favoritos", "Los 5 favoritos"), ("mercado", "Mercado"), ("avisos", "Avisos"), ("confiabilidad", "Confiabilidad"), ("seguridad", "Seguridad"), ("alternativas", "Alternativas"), ("ampliado", "Más modelos"), ("automaticos", "Automático"), ("costos", "Costos"), ("checklist", "Checklist"), ("fuentes", "Fuentes")]
+    secciones = [(i, t) for i, t in secciones if f'id="{i}"' in (veredicto_html + favoritos_html + chart_html + avisos_html + conf_html + safe_html + alt_html + radar_html + auto_html + cost_html + checklist_html + fuentes_html)]
     toc = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in secciones)
 
     doc = f"""<!DOCTYPE html>
@@ -409,6 +416,10 @@ h2 {{ font-size: clamp(25px, 3.3vw, 38px); line-height:1.12; letter-spacing:-.02
 h3 {{ margin:0; letter-spacing:-.01em; }}
 .section-head p {{ margin:0; color:var(--muted); font-size:16.5px; }}
 .card {{ background:var(--paper); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); }}
+details.details-card {{ background:var(--paper); border:1px solid var(--line); border-radius:16px; padding:0 20px; margin-top:14px; box-shadow:0 4px 18px rgba(20,24,31,.04); }}
+details.details-card summary {{ cursor:pointer; padding:16px 0; font-weight:800; font-size:15px; }}
+details.details-card[open] summary {{ border-bottom:1px solid var(--line); margin-bottom:6px; }}
+details.details-card .table-wrap {{ margin:8px 0 14px; }}
 .verdict-card {{ background:linear-gradient(180deg, #fffdf9, #fbf6ec); border:1px solid var(--line); border-radius:24px; padding:clamp(22px, 3vw, 38px); box-shadow:var(--shadow); }}
 .verdict-card h2 {{ font-size: clamp(28px, 3.8vw, 44px); }}
 .lead {{ font-size:18px; color:#3b424d; max-width:930px; }}
@@ -545,6 +556,7 @@ hr.sep {{ border:0; border-top:1px solid var(--line); margin:34px 0 0; }}
 {conf_html}
 {safe_html}
 {alt_html}
+{radar_html}
 {auto_html}
 {cost_html}
 {checklist_html}
@@ -553,21 +565,21 @@ hr.sep {{ border:0; border-top:1px solid var(--line); margin:34px 0 0; }}
 </main>
 <footer class="wrap">
   <p>{esc(d.get("footer", ""))}</p>
-  <p><a href="avisos-relevados.csv">Descargar los {len(avisos)} avisos relevados en CSV</a> · <a href="https://github.com/lucahttp/un-auto-para-juani" target="_blank" rel="noopener">Código y fuentes en GitHub</a></p>
+  <p><a href="avisos-relevados.csv">Descargar los {len(csv_avisos)} avisos relevados en CSV</a> · <a href="https://github.com/lucahttp/un-auto-para-juani" target="_blank" rel="noopener">Código y fuentes en GitHub</a></p>
 </footer>
 </body>
 </html>
 """
     OUT.write_text(doc, encoding="utf-8")
     print(f"OK -> {OUT} ({OUT.stat().st_size:,} bytes)")
-    if avisos:
+    if csv_avisos:
         csv_path = ROOT / "avisos-relevados.csv"
         with csv_path.open("w", encoding="utf-8-sig", newline="") as fh:
             w = csv.writer(fh, delimiter=";")
             w.writerow(["Fuente", "Modelo", "Versión", "Año", "Km", "Precio", "Ubicación", "Vendedor / nota", "Alerta", "URL"])
-            for a in avisos:
+            for a in csv_avisos:
                 w.writerow([a.get("fuente", ""), a.get("modelo", ""), a.get("version", ""), a.get("anio", ""), a.get("km", ""), a.get("precio_txt") or money(a.get("precio")), a.get("ubicacion", ""), a.get("vendedor", ""), a.get("alerta", ""), a.get("url", "")])
-        print(f"OK -> {csv_path} ({len(avisos)} filas)")
+        print(f"OK -> {csv_path} ({len(csv_avisos)} filas)")
 
 
 if __name__ == "__main__":
