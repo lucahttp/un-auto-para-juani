@@ -1,0 +1,476 @@
+[
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · búsqueda Fiat Argo usado ≤ $11M",
+    "url": "https://autos.mercadolibre.com.ar/fiat/argo/_PriceRange_0-11000000_ITEM*CONDITION_2230581",
+    "nota": "1 resultado (2018, 86.000 km, Bahía Blanca, con granizo) sobre 229 usados."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · búsqueda Toyota Yaris usado ≤ $11M",
+    "url": "https://autos.mercadolibre.com.ar/toyota/yaris/_PriceRange_0-11000000_ITEM*CONDITION_2230581",
+    "nota": "Sin resultados sobre 797 usados; el más barato del país es un 2020 XLS a $15M (anticipo)."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · búsqueda Toyota Corolla usado ≤ $11M",
+    "url": "https://autos.mercadolibre.com.ar/toyota/corolla/_PriceRange_0-11000000_ITEM*CONDITION_2230581",
+    "nota": "48 resultados (35 en ARS), todos 1997-2013."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · búsqueda Nissan Versa usado ≤ $11M",
+    "url": "https://autos.mercadolibre.com.ar/nissan/versa/_PriceRange_0-11000000_ITEM*CONDITION_2230581",
+    "nota": "5 resultados: 2 comprables, 2 trampas y 1 en dólares."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · búsqueda Fiat Cronos usado ≤ $11M",
+    "url": "https://autos.mercadolibre.com.ar/fiat/cronos/_PriceRange_0-11000000_ITEM*CONDITION_2230581",
+    "nota": "Sin resultados sobre 1.123 usados; el más barato es un 2018 Drive a $12,5M ($12M contado)."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Fiat Argo 2018 1.3 Drive GSE (Bahía Blanca)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-2364388393-fiat-argo-13-drive-gse-pack-conectividad-_JM",
+    "nota": "Único Argo ≤ $11M; verificado con navegador. Marcas de granizo."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Nissan Versa 2018 1.6 Advance AT (Pilar)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-2410033181-nissan-versa-16-advance-at-_JM",
+    "nota": "270.000 km, motor de 70.000 km (Cesvi), caja con service reciente."
+  },
+  {
+    "tipo": "Guías de precios",
+    "titulo": "CCA · Guía de precios Autos, Pick Ups y Utilitarios · Diciembre 2026",
+    "url": "https://www.cca.org.ar/descargas/precios/Autos.pdf",
+    "nota": "Valores de referencia de comercio; tabulación propia disponible en datos/cca_dic2026_extraido.json."
+  },
+  {
+    "tipo": "Guías de precios",
+    "titulo": "iProfesional · Qué auto podés comprar con $10 millones en 2026",
+    "url": "https://www.iprofesional.com/autos/462460-que-auto-podes-comprar-con-10-millones-en-2026",
+    "nota": "22-ago-2026. Usados de ~10 años promedio; lista CCA y checklist de compra."
+  },
+  {
+    "tipo": "Guías de precios",
+    "titulo": "La Nación · 10 autos usados “irrompibles” por menos de $16 millones",
+    "url": "https://www.lanacion.com.ar/autos/10-autos-usados-irrompibles-por-menos-de-16-millones-para-tu-primer-vehiculo-nid29042026/",
+    "nota": "03-may-2026. Relevamiento de talleres, ACA y Kavak."
+  },
+  {
+    "tipo": "Guías de precios",
+    "titulo": "DeAutos · Autos usados más confiables en Argentina según los dueños",
+    "url": "https://deautos.com/guias/autos-usados-mas-confiables-argentina-segun-duenos",
+    "nota": "29-sep-2026. Cruza Opinautos, La Nación, ACA y Kavak."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Resultados oficiales",
+    "url": "https://www.latinncap.com/es/resultados",
+    "nota": "Base de resultados; cada modelo tiene su ficha enlazada en la tabla de Seguridad."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Fiat Argo/Cronos + 2 airbags (Test 2021)",
+    "url": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021",
+    "nota": "0 estrellas; 24% adulto / 10% infantil."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Toyota Corolla + 7 airbags (Test 2024)",
+    "url": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024",
+    "nota": "4 estrellas; 73% adulto."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Toyota Yaris + 6 airbags (Test 2025)",
+    "url": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags",
+    "nota": "2 estrellas; 66% adulto."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Nissan Versa + 2 airbags (Test 2016)",
+    "url": "https://www.latinncap.com/es/resultado/nissan-versa-2-airbags-2016",
+    "nota": "8,64/17 adulto; habitáculo inestable."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Chevrolet New Onix Hatchback + 6 airbags (Test 2019)",
+    "url": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags",
+    "nota": "5 estrellas adulto e infantil; solo generación 2020+."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Peugeot 208 + 4 airbags (Test 2021)",
+    "url": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags",
+    "nota": "2 estrellas; 52% adulto."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Renault Sandero/Logan/Stepway + 4 airbags (Test 2024)",
+    "url": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024",
+    "nota": "0 estrellas; 33% adulto."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · VW Nuevo Polo / Polo Track + 4 airbags (Test 2022)",
+    "url": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags",
+    "nota": "3 estrellas; 73% adulto."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Autoblog · Lanzamiento Fiat Cronos (2020)",
+    "url": "https://autoblog.com.ar/lanzamiento-fiat-cronos-2020/",
+    "nota": "Desde MY20, ESP de serie en toda la gama; airbags laterales opcionales/Precision."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Autoacción · En Argentina: Toyota Corolla 2017",
+    "url": "https://autoenaccion.com.ar/en-argentina-toyota-corolla-2017/",
+    "nota": "Control de estabilidad y 7 airbags para toda la gama desde 2017."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "16 Valvulas · Toyota Yaris MY2021",
+    "url": "https://16valvulas.com.ar/toyota-yaris-my2021-lanzamiento-en-argentina-desde-1-293-000",
+    "nota": "Todas las versiones con 7 airbags de serie desde MY21."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Motorweb · Nuevo Nissan Versa en Argentina (2020)",
+    "url": "https://motorwebargentina.com/nuevo-nissan-versa-en-argentina-en-2020",
+    "nota": "6 airbags, ABS/EBD y ESP de serie desde la versión de entrada."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Autocosmos · Motores con correa bañada en aceite (mar-2025)",
+    "url": "https://noticias.autocosmos.com.ar/2025/03/11/todo-lo-que-tenes-que-saber-sobre-los-motores-con-correa-banada-en-aceite",
+    "nota": "Onix/Tracker/Montana 1.0 y 1.2, Ford Ka/EcoSport 1.5 Dragon, PureTech; el 1.0 turbo GSE de Stellantis usa cadena."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Transmission Audit · Nissan Versa 2020+ CVT (Jatco CVT7)",
+    "url": "https://transmissionaudit.com/cars/nissan/versa-2020",
+    "nota": "Ficha no oficial sobre la caja CVT y su mantenimiento."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "seguros.dir.ar · Cuánto sale el seguro de un auto (oct-2026)",
+    "url": "https://seguros.dir.ar/cuanto-sale-el-seguro/",
+    "nota": "Tasas por cobertura y coeficientes de edad, antigüedad, zona y guarda."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Multicotizador · Seguro todo riesgo en Argentina (dic-2026)",
+    "url": "https://multicotizador.ar/guias/cuanto-cuesta-seguro-todo-riesgo",
+    "nota": "Pisos por provincia y cobertura; CABA vs Buenos Aires."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Lusttro · Ranking de seguros de auto 2026 (dic-2026)",
+    "url": "https://www.lusttro.com.ar/blog/ranking-seguros-auto-argentina",
+    "nota": "Rangos de terceros completo por modelo (Cronos, Corolla, 208)."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Segurodeauto.ar · Terceros completo vs todo riesgo (dic-2026)",
+    "url": "https://segurodeauto.ar/terceros-completo-vs-todo-riesgo",
+    "nota": "Diferencia de precio entre coberturas y franquicias."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Kavak · usados hasta $10M (listado oficial)",
+    "url": "https://www.kavak.com/ar/usados",
+    "nota": "38 resultados ≤ $10M; precio de contado separado del financiado. Argo desde ~$16M, Cronos desde ~$18,6M, Corolla desde $13,69M, Versa desde $13,65M."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Autocosmos · Toyota Corolla 2007 XEi 150.000 km ($9,8M, Villa Luro)",
+    "url": "https://www.autocosmos.com.ar/auto/usado/toyota/corolla/18-xei/49d933502979436993ee0e0115cc9124",
+    "nota": "Precio publicado de contado; 150.000 km, mejor relación km/precio entre los Corolla viejos."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "deRuedas · Toyota Corolla 2008 1.6 XLI 330.000 km ($10M, Vicente López)",
+    "url": "https://www.deruedas.com.ar/vendo/Toyota/Corolla/Usado/Buenos-Aires?cod=824768",
+    "nota": "Particular; tarjeta dice GNC y ficha dice Nafta: inconsistencia a confirmar."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "deRuedas · Chevrolet Sonic 2012 LTZ 1.6 AT 85.900 km ($10M)",
+    "url": "https://www.deruedas.com.ar/vendo/Chevrolet/Sonic/Usado/Buenos-Aires?cod=790148",
+    "nota": "Alternativa particular con año/km/AT interesante; papeles al día según el aviso."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "deRuedas · Renault Clio Mío 2016 1.2 118.000 km ($10,5M, CABA)",
+    "url": "https://www.deruedas.com.ar/vendo/Renault/Clio/Usado/Buenos-Aires?cod=821895",
+    "nota": "City car 2016; seguridad básica."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Autocosmos · Fiat Palio 2017 Attractive Pack Top 153.000 km ($10,8M, Olivos)",
+    "url": "https://www.autocosmos.com.ar/auto/usado/fiat/palio/5p-attractive-pack-top/2c3231b33d7740bea6389f090743caee",
+    "nota": "Dueño directo."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Autocosmos · Fiat Punto 2015 1.4 148.500 km ($10M, Garín)",
+    "url": "https://www.autocosmos.com.ar/auto/usado/fiat/punto/5p-14-attractive-pack-top/ebed17808eb942e295bc30828ce2eb80",
+    "nota": "Aviso sin descripción: confirmar que el precio sea de contado."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Autocosmos · Fiat Cronos 2022 1.3 Drive 50.000 km ($7M) — anticipo",
+    "url": "https://www.autocosmos.com.ar/auto/usado/fiat/cronos/13l-drive-gse-pack-conectividad/2f3a0f50269342a2bbf7028864d56365",
+    "nota": "Ejemplo de precio que en realidad es anticipo (cuotas desde $500.000)."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Kavak · Peugeot 207 2015 1.4 Allure 154.212 km ($7.536.782)",
+    "url": "https://www.kavak.com/ar/venta/peugeot-207-14_allure_compact-hatchback-2015?id=574636",
+    "nota": "Contado, no incluye gastos administrativos."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Kavak · Fiat Uno Way 2014 1.4 137.166 km ($9.680.000)",
+    "url": "https://www.kavak.com/ar/venta/fiat-uno-14_8v_way_5p-hatchback-2014?id=574708",
+    "nota": "Opción económica con inspección Kavak."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Kavak · VW Gol Trend 2012 1.6 Pack I 118.000 km ($10.530.000)",
+    "url": "https://www.kavak.com/ar/venta/volkswagen-gol_trend-16_pack_i-hatchback-2012?id=574671",
+    "nota": "Contado."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Kavak · Chevrolet Agile 2014 1.4 LS 108.000 km ($10.260.000)",
+    "url": "https://www.kavak.com/ar/venta/chevrolet-agile-14_ls-hatchback-2014?id=574522",
+    "nota": "Contado."
+  },
+  {
+    "tipo": "Guías de precios",
+    "titulo": "autos.com.ar · Estadísticas de mercado de los 5 modelos",
+    "url": "https://www.autos.com.ar/",
+    "nota": "Precio típico: Argo $18,2M; Cronos $21,5M; Yaris $27,9M; Corolla $27,7M; Versa $18,7M (19-dic-2026)."
+  },
+  {
+    "tipo": "Guías de precios",
+    "titulo": "BRECHA Cars · Mercado de usados",
+    "url": "https://brechacars.com/mercado",
+    "nota": "Mediana general USD 12.800; Corolla típico USD 16.900; Cronos 2022 USD 12.899."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Reddit r/ArAutos · ¿Es un buen auto el Fiat Cronos? (sep-2026)",
+    "url": "https://www.reddit.com/r/ArAutos/comments/1wcr3nw/es_un_buen_auto_el_fiat_cronos/",
+    "nota": "Dueños defienden mecánica y repuestos; critican seguridad y algunos casos de electrónica."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Reddit r/ArAutos · ¿Cuál es la posta sobre el Fiat Argo? (jul-2024)",
+    "url": "https://www.reddit.com/r/ArAutos/comments/1dsyd1h/cu%C3%A1l_es_la_posta_sobre_el_fiat_argo/",
+    "nota": "1.8 E.torQ + Aisin AT6 bien valorado; pantalla y electrónica criticadas."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Reddit r/ArAutos · ¿Vale la pena un Yaris 2019 con 90 mil km? (jul-2026)",
+    "url": "https://www.reddit.com/r/ArAutos/comments/1uwn9b0/vale_la_pena_un_yaris_2019_con_90_mil_km/",
+    "nota": "Sobreprecio y menor equipamiento de seguridad pre-2021."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Reddit r/ArAutos · Corolla automático: ¿buena idea o riesgoso? (jul-2024)",
+    "url": "https://www.reddit.com/r/ArAutos/comments/1dts64p/corolla_con_caja_autom%C3%A1tica_es_buena_idea_o_es/",
+    "nota": "CVT dura bien con fluido cada ~60.000 km; reparación cara."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Reddit r/ArAutos · ¿Qué auto recomiendan con $10M? (nov-2026)",
+    "url": "https://www.reddit.com/r/ArAutos/comments/1y3mgw5/que_auto_recomiendan_prespuesto_10_millones/",
+    "nota": "Con $10M la comunidad salta a alternativas o autos más viejos; Onix nuevo/Cruze/Virtus quedan en $20-22M."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Reddit r/askcarguys · How bad are Nissan Versa CVTs? (mar-2024)",
+    "url": "https://www.reddit.com/r/askcarguys/comments/1b5a3q4/how_bad_are_nissan_versa_cvts/",
+    "nota": "Debate sobre CVT Jatco; mantenimiento cada ~48.000 km y casos de fallas."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Reddit r/ArAutos · Cronos 1.3 CVT, consumo altísimo en ciudad (ene-2026)",
+    "url": "https://www.reddit.com/r/ArAutos/comments/1qdiumu/fiat_cronos_13_cvt_consumo_alt%C3%ADsimo_en_ciudad_es/",
+    "nota": "15,3 L/100 km en CABA con A/C y tránsito pesado."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Reddit r/ArAutos · Ustedes, ¿qué se comprarían usado? Etios, Versa o Cronos (sep-2025)",
+    "url": "https://www.reddit.com/r/ArAutos/comments/1n5a9bi/ustedes_que_se_comprarian_usado_etios_versa_o/",
+    "nota": "Debate de prioridades: seguridad, espacio, confiabilidad y costo."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Ámbito · ¿Cuánto cuesta asegurar un auto en Argentina? (17-dic-2026)",
+    "url": "https://www.ambito.com/autos/cuanto-cuesta-asegurar-un-auto-argentina-y-como-impacta-en-tu-presupuesto-mensual-n6356341",
+    "nota": "Terceros completo CABA $90.403-$134.569/mes; PBA $64.188-$124.226."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Naranja X · ¿Cuánto cuesta mantener un auto en Argentina? (18-dic-2026)",
+    "url": "https://www.naranjax.com/blog/cuanto-cuesta-mantener-un-auto-en-argentina",
+    "nota": "Combustible, cochera, transferencia y costos de mantenimiento."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Naranja X · ¿Cuánto cuesta transferir un auto?",
+    "url": "https://www.naranjax.com/blog/cuanto-cuesta-transferir-un-auto-en-argentina",
+    "nota": "Arancel, sellos, formulario 08, informe de multas y verificación policial."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Patente.ar · Cómo se calcula la patente de un auto",
+    "url": "https://patente.ar/guia-automotor/como-se-calcula-la-patente-de-un-auto",
+    "nota": "Alícuotas CABA y PBA; modelos 1990-2015 municipalizados en PBA."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Patente.ar · Precio de la VTV 2026",
+    "url": "https://patente.ar/guia-automotor/precio-de-la-vtv-2026",
+    "nota": "CABA $96.968,19; PBA $114.105,99; frecuencia anual según antigüedad."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Toyota Yacopini · Precios de service (nov-2026)",
+    "url": "https://toyotayacopini.com/servicio-de-posventa/",
+    "nota": "Etios $260.900-$515.500; Yaris $330.700-$515.500; Corolla $443.000-$643.100."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Federación Patronal · Seguro todo riesgo",
+    "url": "https://www.fedpat.com.ar/seguros/seguro-de-auto/seguro-contra-todo-riesgo",
+    "nota": "Cobertura disponible para autos de hasta 10 años."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "carChecking · Inspección precompra",
+    "url": "https://www.carchecking.com.ar/",
+    "nota": "Inspección desde $99.999."
+  },
+  {
+    "tipo": "Costos",
+    "titulo": "Ellaburante · Precios de mecánico 2026",
+    "url": "https://ellaburante.com/blog/mecanico-automotor-precios-2026",
+    "nota": "Service completo independiente $104.000-$195.000; frenos, aceite y filtros."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Facebook Marketplace · búsqueda Buenos Aires (radios 64-65 km)",
+    "url": "https://www.facebook.com/marketplace/buenosaires/search?query=auto%20usado",
+    "nota": "Revisado sin login en incógnito. El precio publicado de muchos avisos es anticipo, no precio de contado."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Facebook Marketplace · Fiat Argo 2019 1.3 Drive 44.000 km ($10,5M, Wilde)",
+    "url": "https://www.facebook.com/marketplace/item/1862665694768727/",
+    "nota": "Particular; “con $10.500.000 te lo llevas”; titular y papeles al día según el aviso."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Facebook Marketplace · Toyota Corolla 2015 XLI 1.8 ($9,8M, CABA)",
+    "url": "https://www.facebook.com/marketplace/item/1474415548216231/",
+    "nota": "Particular; listo para transferir, papeles al día; el Corolla más moderno relevado ≤ $11M."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Facebook Marketplace · Nissan Versa 2018 GNC AT 180.000 km ($9,9M, CABA)",
+    "url": "https://www.facebook.com/marketplace/item/30427493866853549/",
+    "nota": "Particular; alto km, GNC y caja a revisar."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "Facebook Marketplace · Fiat Cronos 2020 1.3 Drive 83.000 km ($8,3M de anticipo)",
+    "url": "https://www.facebook.com/marketplace/item/2373055203472114/",
+    "nota": "Ejemplo de anticipo: contado $19.500.000."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Facebook · Club Fiat Cronos Argentina (público, 80,2K)",
+    "url": "https://www.facebook.com/groups/332647650553622/",
+    "nota": "Consultas por 1.8 AT (error 1277-00, bobinas, batería), ruido de dirección/crapodina en 1.3, consumo del 1.8 y cadena de distribución."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Facebook · Argo Clube (público, 59,8K, Brasil)",
+    "url": "https://www.facebook.com/groups/1903419939944114/",
+    "nota": "1.3 manual bien valorado; quejas del GSR automatizado, fugas de aceite, dirección y soportes de motor. Versiones brasileñas."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Facebook · Club del Corolla de Argentina (público, 91,4K)",
+    "url": "https://www.facebook.com/groups/364188270440645/",
+    "nota": "Sin falla grave recurrente; vibración al salir en 2017 CVT, calefacción de un lado en 2013, desgaste en unidades viejas."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Facebook · club Nissan Versa argentina (público, 11,1K)",
+    "url": "https://www.facebook.com/groups/1624650347843004/",
+    "nota": "Debate sobre la CVT: algunos la defienden, otros prefieren automáticas de convertidor."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Facebook · TOYOTA YARIS ARGENTINA (público, 8,4K)",
+    "url": "https://www.facebook.com/groups/802851430646516/",
+    "nota": "Consultas puntuales; se confirma que el Yaris es cadenero."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Facebook · Club Toyota Yaris Argentina (privado, 22,6K)",
+    "url": "https://www.facebook.com/groups/2002333329882276/",
+    "nota": "Solo fragmentos públicos indexados: luz de temperatura, ruido de puerta 2022/2023, altura baja."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Toyota Corolla automático usado ≤ $11M",
+    "url": "https://autos.mercadolibre.com.ar/toyota/corolla/automatica/_PriceRange_0-11000000_ITEM*CONDITION_2230581",
+    "nota": "12 resultados, todos 1999-2011."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Chevrolet Prisma 1.4 LTZ AT6 2014 (205.000 km, $10,9M, CABA)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-2314587363-chevrolet-prisma-14-ltz-at-98cv-_JM",
+    "nota": "Particular; mantenimiento de caja, correa, tren delantero y cubiertas documentado en el aviso."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Fiat Cronos 2018 1.8 Precision AT6 ($13,99M = anticipo)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-2279093531-fiat-cronos-18-16v-precision-at6-pack-premium-_JM",
+    "nota": "Contado $19.990.000 + gastos; el precio bajo es opción de anticipo."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Toyota Corolla 2011 XEI AT Pack 220.000 km ($8,79M, Chubut)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-4316368834-toyota-corolla-18-xei-at-pack-_JM",
+    "nota": "Particular, listo para transferir; fuera de CABA/GBA."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Nissan Versa automático usado ≤ $11M",
+    "url": "https://autos.mercadolibre.com.ar/nissan/versa/automatica/_PriceRange_0-11000000_ITEM*CONDITION_2230581",
+    "nota": "4 resultados: dos candidatos reales y dos trampas (anticipo y caja fallando)."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Fiat Argo automático (ordenado por menor precio)",
+    "url": "https://autos.mercadolibre.com.ar/fiat/argo/automatica/_OrderId_PRICE_ITEM*CONDITION_2230581_NoIndex_True",
+    "nota": "Publicados desde ~$17,2M (2018 1.8 Precision AT)."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Toyota Yaris automático (ordenado por menor precio)",
+    "url": "https://autos.mercadolibre.com.ar/toyota/yaris/automatica/_OrderId_PRICE_ITEM*CONDITION_2230581_NoIndex_True",
+    "nota": "Más barato: 2017 1.5 CVT 91.000 km a $17,99M."
+  }
+]

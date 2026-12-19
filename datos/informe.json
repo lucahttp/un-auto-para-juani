@@ -1,0 +1,448 @@
+{
+  "portada": {
+    "titulo_html": "Un auto confiable por <em>$11 millones</em>: lo que el mercado realmente ofrece",
+    "bajada": "Investigación para un conductor de 26 años que busca su primer auto en Argentina. Revisamos Fiat Argo, Fiat Cronos, Toyota Yaris, Toyota Corolla, Nissan Versa, alternativas, avisos reales y lo que dicen dueños, mecánicos y especialistas.",
+    "fecha": "Sábado 19 de diciembre de 2026 · Argentina",
+    "stats": [
+      {
+        "valor": "$11M",
+        "label": "Presupuesto tope (ideal: ≤ $10M)"
+      },
+      {
+        "valor": "2",
+        "label": "Argo ≤ $11M: uno con granizo y un 2019 en Facebook"
+      },
+      {
+        "valor": "0",
+        "label": "Yaris ≤ $11M verificables en MercadoLibre y Facebook"
+      },
+      {
+        "valor": "$15-18M",
+        "label": "Piso de un favorito 2020+ con seguridad completa"
+      }
+    ],
+    "site_title": "Un auto para Juani · Usados por $11 millones (diciembre 2026)",
+    "brand": "Un auto para Juani · Autos usados",
+    "brand_mark": "J"
+  },
+  "veredicto": {
+    "titulo": "Con $11 millones, sus favoritos están a un salto de distancia",
+    "bajada": "La foto de MercadoLibre es contundente: no hay ningún Yaris ni Cronos usado por ≤ $11M, hay un solo Argo (con granizo) y los Corolla y Versa que entran son antiguos o muy caminados. En Facebook Marketplace aparece un Argo 2019 con 44.000 km a $10,5M y un Corolla 2015 XLI a $9,8M, pero casi todos los demás “baratos” son anticipos o financiación. Si quiere un favorito reciente y seguro, el presupuesto real arranca en $15-18M. Si el tope es rígido, conviene cambiar de estrategia antes que forzar una mala unidad.",
+    "si_titulo": "Si puede estirar el presupuesto",
+    "si_html": "Con $12,5M-$13,5M, el <strong>Fiat Cronos 1.3 manual 2021-2022</strong> es la opción más racional de sus favoritos. Si puede llegar a $15-18M, priorizar <strong>Toyota Corolla 2017+ XLI</strong> (7 airbags + ESP) o <strong>Yaris 2021+</strong> (7 airbags + VSC); el Yaris pasa a ser la mejor compra del lote. Para ciudad y bajo costo, <strong>Nissan Versa 2020+ manual</strong> es razonable. Evitar CVT sin historial de fluidos y versiones base sin ESP.",
+    "no_titulo": "Si el tope de $11M es rígido",
+    "no_html": "No comprar un Argo/Cronos 2018-2019 muy caminado solo por la estética, ni un Yaris/Corolla/Versa 2020+ “regalado” sin revisar. Si aparece un <strong>Argo 2019 como el de Wilde (44.000 km, $10,5M)</strong> o un <strong>Corolla 2015 XLI a $9,8M</strong>, son las excepciones que justifican revisar. Si no, bajar a un usado 2013-2018 simple y bien mantenido: <strong>VW Gol Trend 1.6, Chevrolet Onix/Prisma 1.4 manual, Renault Logan/Sandero, Peugeot 208 1.5/1.6 manual o Toyota Etios</strong>. Si acepta un auto de 20 años, un <strong>Corolla 2005-2008 1.8 (1ZZ-FE)</strong> bien mantenido es la apuesta más confiable por plata, pero sin ESP y con seguridad vieja. Apuntar a un precio de compra de ≤ $9,5M-$9,8M para cubrir transferencia, inspección y puesta a punto.",
+    "alerta_html": "<strong>Si un Corolla 2017+, Yaris 2021+ o Versa 2020+ aparece por debajo de $11M, tratarlo como sospechoso hasta probar lo contrario.</strong> En Facebook Marketplace, muchos precios publicados son el <strong>anticipo</strong>: un Cronos 2020 figura a $8,3M, pero la descripción dice “contado $19,5M”; un Yaris 2024 a $7,9M tiene contado $29,9M. Antes de viajar, pedir por chat el precio total de contado, libre deuda y dominio. No señar sin verificación policial y mecánica."
+  },
+  "favoritos_intro": "Notas orientativas de 0 a 5 según confiabilidad reportada, seguridad, costo de mantenimiento y disponibilidad real bajo el tope. La columna “entrada real” es la unidad más accesible que se consigue, no la guía de precios.",
+  "favoritos": [
+    {
+      "modelo": "Fiat Argo",
+      "version_clave": "1.3 Drive / 1.8 Precision · 2018-2020",
+      "veredicto": "2 unidades ≤ $11M",
+      "veredicto_kind": "warn",
+      "precio_entrada": "$10M ML (2018, 86.000 km, granizo) · $10,5M FB (2019, 44.000 km, Wilde)",
+      "confiabilidad": 3,
+      "seguridad": 2,
+      "costo": 4,
+      "resumen": "La unidad de ML tiene daño de granizo y está en Bahía Blanca. En Facebook hay un 2019 1.3 Drive con 44.000 km a $10,5M en Wilde: si es real y sano, es la mejor excepción del lote. Un Argo MY2020+ con ESP y pocos km ya está en $16M según CCA. El 1.3 Firefly usa cadena; el 1.8 E.torQ AT6 gasta más pero es robusto."
+    },
+    {
+      "modelo": "Toyota Yaris",
+      "version_clave": "1.5 XS / XLS · 2018-2021",
+      "veredicto": "No entra",
+      "veredicto_kind": "bad",
+      "precio_entrada": "$15M ML (2020 XLS, 79.000 km, anticipo) · contados en FB: $23M-$29,9M",
+      "confiabilidad": 5,
+      "seguridad": 3,
+      "costo": 4,
+      "resumen": "Cero usados ≤ $11M en MercadoLibre y ninguna unidad limpia verificable en Facebook: los avisos de $7M-$10M son anticipos o planes (un 2024 XLS a $7,9M tiene contado $29,9M); hay un 2017 S CVT a $9.999.000 sin descripción, no verificable. El piso en ML es un 2020 XLS a $15M, también anticipo. Si el presupuesto sube a $16-18M, un Yaris 2021+ con 7 airbags pasa a ser la mejor compra."
+    },
+    {
+      "modelo": "Toyota Corolla",
+      "version_clave": "1.8 XLI / XEI · 2008-2015 (vs 2017+)",
+      "veredicto": "Solo 2008-2015",
+      "veredicto_kind": "warn",
+      "precio_entrada": "$7,8M-$9,8M (2008-2015, 143.000-558.000 km; FB 2015 XLI $9,8M)",
+      "confiabilidad": 5,
+      "seguridad": 4,
+      "costo": 3,
+      "resumen": "Hay 48 ≤ $11M en ML, todos 1997-2013. En Facebook aparecen mejores opciones: 2015 XLI 1.8 a $9,8M en CABA (papeles al día), 2009 2.0 a $7,8M y 2008 XEI AT a $8,5M; también un 2013 con 558.000 km ex taxi y un 2012 con $3,6M de multas. El “irrompible” con 7 airbags y ESP es 2017+ y arranca en $16,8M (CCA)."
+    },
+    {
+      "modelo": "Nissan Versa",
+      "version_clave": "1.6 Sense/Advance · 2013-2018 vs 2020+",
+      "veredicto": "Solo viejo y AT",
+      "veredicto_kind": "bad",
+      "precio_entrada": "$9,5M FB (2017 Sense MT) · $9,9M FB (2018 GNC AT, 180.000 km) · $10,2M/$10,5M ML",
+      "confiabilidad": 4,
+      "seguridad": 2,
+      "costo": 4,
+      "resumen": "En ML entran 5, pero solo 2 son compra real: 2013 Visia MT 210.000 km ($10,2M) y 2018 Advance AT 270.000 km con motor de 70.000 km ($10,5M). En FB hay un 2017 Sense MT a $9,5M (concesionario, garantía 90 días) y un 2018 GNC AT con 180.000 km a $9,9M. El Versa 2020+ (6 airbags + ESP) arranca en $18,1M. El anterior es robusto pero inseguro; evitar ex taxi/GNC sin papeles."
+    },
+    {
+      "modelo": "Fiat Cronos",
+      "version_clave": "1.3 Drive / 1.8 Precision · 2018+",
+      "veredicto": "No en ML; dudas en FB",
+      "veredicto_kind": "bad",
+      "precio_entrada": "$12M contado ML (2018, 122.000 km, repintado) · FB: $10M (2020, sin datos) y $9M (2022, financia parte)",
+      "confiabilidad": 3,
+      "seguridad": 2,
+      "costo": 4,
+      "resumen": "Cero ≤ $11M en MercadoLibre. El más barato es un 2018 Drive a $12,5M publicado ($12M contado) y repintado entero. En FB hay un 2020 sin versión ni km a $10M y un 2022 que “financia una parte” a $9M; el resto son anticipos. Si estira a $12,5M-$13,5M, un 1.3 manual 2021-2022 con historial es la opción más racional de sus favoritos. La seguridad recién sube desde MY2020 con ESP de serie; 2 airbags en versiones base."
+    }
+  ],
+  "chart_presupuesto": {
+    "presupuesto": 11000000,
+    "escala_max": 20000000,
+    "intro": "Valores de referencia de la Cámara del Comercio Automotor (guía CCA de diciembre 2026) para la versión base de cada favorito en el año más antiguo que ya trae el equipamiento de seguridad razonable: ESP de serie en los Fiat, 7 airbags + ESP en Corolla y Yaris, 6 airbags + ESP en Versa. Ninguno baja de $15M.",
+    "items": [
+      {
+        "modelo": "Fiat Cronos 2020",
+        "detalle": "1.3 Drive GSE · MY20 con ESP",
+        "precio": 15057000
+      },
+      {
+        "modelo": "Fiat Argo 2020",
+        "detalle": "1.3 Drive GSE · MY20 con ESP",
+        "precio": 16009000
+      },
+      {
+        "modelo": "Toyota Corolla 2017",
+        "detalle": "1.8 XLI MT · 7 airbags + ESP",
+        "precio": 16769000
+      },
+      {
+        "modelo": "Toyota Yaris 2021",
+        "detalle": "1.5 XS 6MT · 7 airbags + VSC",
+        "precio": 17962000
+      },
+      {
+        "modelo": "Nissan Versa 2020",
+        "detalle": "1.6 Sense · 6 airbags + ESP",
+        "precio": 18077000
+      }
+    ],
+    "nota": "Valores en miles de pesos de la guía CCA (convertidos a pesos). Son precios de referencia de comercio, no de cierre. La versión testeada por Latin NCAP puede diferir del equipamiento argentino; ver sección Seguridad."
+  },
+  "mercado_html": "<div class=\"market-notes\">\n<div class=\"note-card\"><h3>Lo que dice la guía CCA</h3><p>Un Argo o Cronos 2018 base arranca en $13,7M; un Yaris 2018 XS en $15,0M; un Corolla 2017 XLI en $16,8M; un Versa 2020 Sense en $18,1M. Con $11M solo entran el Corolla 2012 XLI ($9,8M) y el Versa 2014-2016 ($9,7M-$10,9M).</p></div>\n<div class=\"note-card\"><h3>MercadoLibre</h3><p>Usado y ≤ $11M: 0 Yaris, 0 Cronos, 1 Argo (con granizo), 5 Versa (2 comprables, 2 trampas y 1 en dólares) y 48 Corolla de 1997-2013. Las unidades “baratas” suelen esconder deuda, anticipo, caja rota o kilometraje extremo.</p></div>\n<div class=\"note-card\"><h3>Otros portales</h3><p>Kavak no tiene los 5 favoritos ≤ $11M (Argo desde ~$16M; Cronos desde ~$18,6M; Corolla desde $13,69M; Versa desde $13,65M). Autocosmos y deRuedas solo aportan Corolla 1998-2008 por $7,5M-$10,8M. CarOne no tiene usados ≤ $11M; DeMotores está caído y OLX no resuelve DNS.</p></div>\n<div class=\"note-card\"><h3>Facebook Marketplace</h3><p>Aparecen dos excepciones: Argo 2019 1.3 Drive con 44.000 km a $10,5M en Wilde y Corolla 2015 XLI a $9,8M en CABA. Pero la mayoría de los precios bajos son anticipos: Yaris 2024 a $7,9M con contado $29,9M; Cronos 2020 a $8,3M con contado $19,5M.</p></div>\n<div class=\"note-card\"><h3>El tamaño del salto</h3><p>Según autos.com.ar, el precio típico es $18,2M para Argo, $21,5M para Cronos, $27,9M para Yaris, $27,7M para Corolla y $18,7M para Versa. Con $11M (≈ USD 6.500 al blue) el presupuesto está 40-60% por debajo del precio típico de los cinco favoritos.</p></div>\n<div class=\"note-card\"><h3>Cuidado con los “precios ganga”</h3><p>En Autocosmos, un Cronos 2022 a $7M era solo el anticipo (cuotas desde $500.000) y un Argo 2025 a $2,47M tenía descripción contradictoria. En ML, un Versa 2014 a $10M también era anticipo. Si el precio no cierra por ningún lado, leer la ficha completa antes de ilusionarse.</p></div>\n<div class=\"note-card\"><h3>Grupos de Facebook</h3><p>En el Club Fiat Cronos Argentina (80,2K, público) hay consultas por ruido de caja de dirección, crapodina, bobinas y un 1.8 AT que no arranca (error 1277-00). En Corolla (91,4K) no surge una falla grave recurrente; en Versa (11,1K) la CVT divide aguas. Son reportes anecdóticos, no estadísticas.</p></div>\n<div class=\"note-card\"><h3>El consejo de los que saben</h3><p>ACA, Kavak y talleres consultados por La Nación ponen arriba al Corolla, Etios, Gol Trend, Sandero/Logan y Classic por mecánica probada y repuestos. Las opiniones sobre Cronos y 208 están más divididas. La regla de Reddit: “no te enamores del modelo, enamorate de la unidad y del historial”.</p></div>\n</div>",
+  "avisos_intro": "Avisos reales abiertos con navegador el 19 de diciembre de 2026 en MercadoLibre, Facebook Marketplace, Autocosmos, Kavak y deRuedas. Se incluyen también referencias por encima de $11M y trampas (anticipos, deudas, cajas rotas) para mostrar el piso real del mercado. Los precios son de publicación y no incluyen gastos de transferencia ni deudas ocultas.",
+  "avisos_nota": "Verificación: los avisos de MercadoLibre y las fichas de Facebook Marketplace, Autocosmos, Kavak y deRuedas fueron abiertos individualmente el 19/12/2026; los datos son responsabilidad del vendedor. Los avisos de Facebook pueden tener fechas relativas y no ser exhaustivos. Antes de señar, confirmar por escrito el precio total de contado, deudas, prendas y realizar verificación policial y mecánica. Los avisos pueden darse de baja o cambiar de precio.",
+  "confiabilidad_intro": "Síntesis de opiniones de dueños, foros y fuentes especializadas. Ningún modelo es “cero problema”: el historial de mantenimiento y el trato pesan tanto como la marca.",
+  "confiabilidad": [
+    {
+      "modelo": "Fiat Argo / Cronos 1.3",
+      "motor": "1.3 Firefly 99 cv · 3 cilindros",
+      "caja": "Manual 5v",
+      "veredicto": "Correcto con mantenimiento",
+      "kind": "warn",
+      "fortalezas": "Cadena de distribución (no correa bañada), consumo bajo, repuestos abundantes y baratos, buena altura y baúl en Cronos.",
+      "fallas": "Ruidos y vibraciones de tres cilindros, consumo de aceite en algunas unidades y ruidos/tirones de caja reportados; calidad de armado y pantalla irregulares. El 1.3 manual es ágil en ciudad pero corto en ruta cargado; el 1.3 CVT es lento y glotón en tránsito pesado (un dueño reportó 15,3 L/100 km en CABA con A/C). En el Club Fiat Cronos Argentina aparecen ruido de caja de dirección (1.3 2022) y de pedal/crapodina (1.3 con 60.000 km); en el Argo Clube brasileño, fuga de aceite detrás del motor (sensor), golpes en la dirección y soportes de motor vencidos. Versiones base 2018-2019 con 2 airbags y sin ESP.",
+      "buscar": "Historial de aceite y filtros, ruido de cadena en frío, fugas de aceite, embrague, sincronizados, caja de dirección, crapodina y soportes de motor. Preferir MY2020+ (ESP de serie), Precision (4 airbags) o 1.8 AT. Si es 1.3 CVT, probar salida y sobrepaso: no es para ruta ni uso cargado."
+    },
+    {
+      "modelo": "Fiat Argo / Cronos 1.8",
+      "motor": "1.8 E.torQ 130 cv · 4 cilindros",
+      "caja": "Manual 5v o AT6 Aisin",
+      "veredicto": "Mecánica probada, gasta más",
+      "kind": "warn",
+      "fortalezas": "Motor conocido y duradero, caja automática Aisin de convertidor de par (no CVT) muy robusta según dueños, más aire y empuje que el 1.3. Las versiones full Precision/HGT podían traer ESP y 4 airbags antes de MY2020.",
+      "fallas": "Consumo alto (10-11 L/100 km en ciudad; en el grupo argentino dicen que “asusta un poco”), respuesta pobre a bajas vueltas; la versión automática y el pack Premium suben de precio y de mantenimiento. En el Club Fiat Cronos Argentina se reportan falla de bobina y batería de vida corta en 1.8, y un caso de 1.8 AT que no arranca con error 1277-00; en el grupo brasileño se menciona el enfriador de calor de la caja AT como punto a revisar.",
+      "buscar": "Service de aceite de caja AT6 y enfriador (si es automático), fallas de encendido/bobinas, batería, fugas de aceite, soportes de motor y refrigerante. Si está en precio, suele ser mejor compra que un 1.3 base."
+    },
+    {
+      "modelo": "Toyota Yaris 1.5",
+      "motor": "1.5 2NR · 4 cilindros",
+      "caja": "Manual 6v o CVT",
+      "veredicto": "Muy confiable",
+      "kind": "ok",
+      "fortalezas": "Mecánica Toyota probada, excelente reputación de durabilidad, bajo consumo, 7 airbags desde MY2021 y buena red de service.",
+      "fallas": "Interior sencillo y ruidoso (“parece del 2010”); la CVT es lenta y ruidosa en ciudad y puede tener reparaciones caras si fue mal mantenida. En grupos de Yaris aparecen consultas puntuales por ruido en puerta del acompañante (2022/2023), luz de temperatura, alerta de frenado autónomo y altura al piso baja; no surgió una falla grave masiva. Las versiones 2018-2020 de entrada tenían menos airbags y ESP que MY2021+.",
+      "buscar": "Comprobantes de service de CVT, prueba en frío y en caliente, ruidos de caja, dirección y tren delantero. Preferir MY2021+ por los 7 airbags."
+    },
+    {
+      "modelo": "Toyota Corolla 1.8 / 2.0",
+      "motor": "1.8 1ZZ-FE / 2ZR-FE o 2.0 M20A · 4 cilindros",
+      "caja": "Manual o CVT",
+      "veredicto": "El más recomendado",
+      "kind": "ok",
+      "fortalezas": "Referente de confiabilidad y reventa; 7 airbags + ESP desde 2017; excelente para ruta. La 9ª generación (2005-2008, 1.8 1ZZ-FE) y la 10ª (2009-2013, 2ZR-FE) son muy duraderas si tuvieron mantenimiento. Repuestos originales y alternativos disponibles.",
+      "fallas": "Poca altura al piso, costo de repuestos y services más alto que un compacto; las versiones previas a 2017 no tienen ESP ni 7 airbags; la 4AT vieja es lenta y tragadora. La CVT dura bien con fluido cada ~60.000 km; repararla es caro. En el Club del Corolla de Argentina se ven consultas por vibración/tambaleo al salir en un 2017 CVT (cubiertas, llantas, discos, ejes) y calefacción que calienta de un solo lado en un 2013; en 2004-2012 el riesgo es antigüedad, consumo de aceite y GNC.",
+      "buscar": "Service completo, estado de CVT/4AT (si aplica), fluido de caja, tren delantero, embrague, bujes, cubiertas, discos y pérdidas de aceite. No confiarse por ser Toyota: 20 años y varios dueños pueden ser una caja de Pandora."
+    },
+    {
+      "modelo": "Nissan Versa 2020+",
+      "motor": "1.6 HR16 · 4 cilindros",
+      "caja": "Manual 5v o CVT",
+      "veredicto": "Buen auto, CVT a cuidar",
+      "kind": "warn",
+      "fortalezas": "6 airbags y ESP desde la versión base, habitáculo amplio, baúl grande, motor conocido y bajo consumo.",
+      "fallas": "La CVT Jatco es el punto débil histórico de Nissan: exige mantenimiento (fluido cada ~48.000-50.000 km) y puede tener reparaciones caras; en el club argentino las opiniones dividen entre quienes la defienden y quienes prefieren las automáticas de convertidor. En un grupo brasileño, un dueño reportó CVT rota a 110.000 km: reparación superior a R$ 10.000 y caja nueva R$ 35.000 (2024). Repuestos más caros que Fiat/Toyota.",
+      "buscar": "Historial de service de la CVT (aceite y filtros), prueba de tironeos o patinaje, temperatura de caja. Si no hay comprobantes, presupuestar cambio de fluido o descartar."
+    },
+    {
+      "modelo": "Nissan Versa 2013-2019",
+      "motor": "1.6 HR16 · 4 cilindros",
+      "caja": "Manual 5v o AT4",
+      "veredicto": "Barato, pero inseguro",
+      "kind": "bad",
+      "fortalezas": "Mecánica sencilla y duradera (“indestructible” según dueños y remiseros), repuestos accesibles aunque más caros que Fiat, bajo costo de mantenimiento; la 4AT de convertidor es simple y confiable, aunque lenta.",
+      "fallas": "Latin NCAP 2016 con 2 airbags: 8,64/17 en adulto y habitáculo inestable. Muchas unidades con GNC, uso de taxi/remís o más de 250.000 km. Poco refinado y gastador para su tamaño, aunque la 4AT de convertidor es más simple y reparable que una CVT.",
+      "buscar": "Que no haya sido taxi/remís/app, compresión de motor, estado y documentación del GNC (oblea, factura, taller), caja automática y chasis. Solo tiene sentido si está muy barato y bien mantenido."
+    },
+    {
+      "modelo": "Chevrolet Onix / Prisma 2020+",
+      "motor": "1.2 o 1.0 turbo · 3 cilindros",
+      "caja": "Manual o automática",
+      "veredicto": "Seguro, pero ojo con la correa",
+      "kind": "warn",
+      "fortalezas": "5 estrellas Latin NCAP con 6 airbags y ESC (2019), buen equipamiento y consumo; muy popular.",
+      "fallas": "La correa de distribución bañada en aceite de los 1.0/1.2 de Onix, Tracker y Montana es un punto crítico: exige aceite y mantenimiento estrictos; hay casos documentados de rotura con daño al motor. La generación anterior (hasta 2019) solo tenía 2 airbags y evaluación pobre.",
+      "buscar": "Solo versión nueva 2020+ con 6 airbags; comprobantes de aceite y correa, escaneo de motor. Si no hay historial, descontar del precio el cambio preventivo."
+    }
+  ],
+  "seguridad_intro": "Resultados oficiales de Latin NCAP para las configuraciones testeadas. Las estrellas y porcentajes no son comparables entre protocolos de distintos años; además, la unidad testeada puede no coincidir con el equipamiento de la versión argentina. Por eso se agrega la columna “equipo de seguridad” con lo que trae cada modelo en el mercado local.",
+  "seguridad": [
+    {
+      "modelo": "Toyota Corolla + 7 airbags",
+      "test": "Test 2024 · protocolo actual",
+      "estrellas": 4,
+      "adulto": 73,
+      "equipo": "7 airbags y ESP de serie desde 2017 en Argentina",
+      "nota": "El mejor resultado reciente entre los favoritos. 73% adulto, 72% infantil, 82% asistencia.",
+      "url": "https://www.latinncap.com/es/resultado/toyota-corolla-7-airbags-2024"
+    },
+    {
+      "modelo": "Volkswagen Nuevo Polo / Polo Track + 4 airbags",
+      "test": "Test 2022 · protocolo actual",
+      "estrellas": 3,
+      "adulto": 73,
+      "equipo": "4 airbags; versión testeada",
+      "nota": "Referencia positiva, pero un Polo/Track 2022+ suele estar por encima de $11M.",
+      "url": "https://www.latinncap.com/es/resultado/volkswagen-nuevo-polo-polo-track-4-airbags"
+    },
+    {
+      "modelo": "Toyota Yaris Sedán/Hatch + 6 airbags",
+      "test": "Test 2025 · protocolo actual",
+      "estrellas": 2,
+      "adulto": 66,
+      "equipo": "En Argentina MY2021+ ofrece 7 airbags y VSC de serie",
+      "nota": "El resultado es de una configuración de 6 airbags; el auto argentino suma uno de rodilla. Aun así, no es un 5 estrellas.",
+      "url": "https://www.latinncap.com/es/resultado/toyota-yaris-sedan-hatchback-6-airbags"
+    },
+    {
+      "modelo": "Peugeot 208 + 4 airbags",
+      "test": "Test 2021 · protocolo actual",
+      "estrellas": 2,
+      "adulto": 52,
+      "equipo": "4 airbags en la versión testeada",
+      "nota": "Débil frente a Corolla o Onix nuevo; el 208 de generación anterior con 2 airbags es peor.",
+      "url": "https://www.latinncap.com/es/resultado/peugeot-208-4-airbags"
+    },
+    {
+      "modelo": "Toyota Yaris + 2 airbags",
+      "test": "Test 2021 · protocolo actual",
+      "estrellas": 1,
+      "adulto": 41,
+      "equipo": "2 airbags · versión base de otros mercados",
+      "nota": "Muestra la diferencia que hace el equipamiento: el mismo modelo con 6 airbags subió a 66% adulto en 2025.",
+      "url": "https://www.latinncap.com/es/resultado/toyota-yaris-2-airbags-2021"
+    },
+    {
+      "modelo": "Renault Sandero / Logan / Stepway + 4 airbags",
+      "test": "Test 2024 · protocolo actual",
+      "estrellas": 0,
+      "adulto": 33,
+      "equipo": "4 airbags · 0% en asistencia",
+      "nota": "Muy débil pese a ser un auto popular y barato de mantener.",
+      "url": "https://www.latinncap.com/es/resultado/renault-sandero-logan-stepway-4-airbags-2024"
+    },
+    {
+      "modelo": "Fiat Argo / Cronos + 2 airbags",
+      "test": "Test 2021 · protocolo actual",
+      "estrellas": 0,
+      "adulto": 24,
+      "equipo": "2 airbags · unidad testeada sin ESP; en Argentina el ESP es de serie desde MY2020",
+      "nota": "0 estrellas; 24% adulto y 10% infantil. Las versiones base siguen siendo de 2 airbags.",
+      "url": "https://www.latinncap.com/es/resultado/fiat-argo-cronos-2-airbags-2021"
+    },
+    {
+      "modelo": "Nissan Versa + 2 airbags (generación anterior)",
+      "test": "Test 2016 · protocolo anterior",
+      "estrellas": null,
+      "adulto": null,
+      "equipo": "2 airbags",
+      "nota": "8,64/17 en adulto y habitáculo inestable. Es el Versa que sí entra en $11M.",
+      "url": "https://www.latinncap.com/es/resultado/nissan-versa-2-airbags-2016"
+    },
+    {
+      "modelo": "Chevrolet New Onix Hatchback + 6 airbags",
+      "test": "Test 2019 · protocolo anterior",
+      "estrellas": 5,
+      "adulto": 85,
+      "equipo": "6 airbags y ESC de serie (generación 2020+)",
+      "nota": "28,90/34 en adulto y 44,33/49 en infantil: 5 estrellas en ambos. Solo aplica a la generación nueva.",
+      "url": "https://www.latinncap.com/es/resultado/chevrolet-new-onix-hatchback-6-airbags"
+    }
+  ],
+  "seguridad_alerta_html": "<strong>Cómo leer esto:</strong> las pruebas con protocolo 2020+ muestran estrellas; las anteriores (2019 y previas) muestran puntajes y no se comparan directamente. En todos los casos, lo importante es el <strong>equipamiento real de la unidad que se compra</strong>: airbags, ESP y fecha de fabricación. El Corolla sumó ESP y 7 airbags en 2017; el Yaris, en MY2021; el Onix/Prisma 2017 y primeros 2018 tuvieron 0 estrellas y desde el 15/01/2018 pasaron a 3; el Sandero/Logan 2018 base con 2 airbags tuvo 1 estrella. Verificar ABS, airbags, ESP y VIN antes de pagar.",
+  "alternativas_intro": "Si el tope de $11M no se mueve, este es el orden de compra sugerido tras cruzar confiabilidad, costo de repuestos, disponibilidad real y riesgo. La regla de oro: manual, motor aspirado, cadena o correa seca con comprobante. La seguridad es el gran compromiso en todos los casos.",
+  "alternativas": [
+    {
+      "modelo": "Volkswagen Gol Trend 1.6 manual",
+      "veredicto": "La opción más equilibrada",
+      "kind": "ok",
+      "rango": "$8,9M-$10,9M (2013-2015) · CCA/Kavak/ML",
+      "porque": "Motor 1.6 súper probado, correa seca, repuestos en cualquier taller y service barato; ACA, Kavak y La Nación lo marcan como ideal para primer auto. Hay unidades 2013-2015 con 109.000-152.000 km en el rango.",
+      "contra": "8-13 años, seguridad vieja (2 airbags, sin ESP en la mayoría), alto riesgo de robo. Si no hay comprobante de correa, tensor y bomba, descontar y hacerlo ya. Evitar versiones sin ABS.",
+      "nota": "Preferir Pack III con ABS o Trendline 2015-2016 con historial. En Kavak: Gol Trend 2012 Pack I 118.000 km a $10,53M; Gol 1.4 2012 105.000 km a $9,97M."
+    },
+    {
+      "modelo": "Chevrolet Onix / Prisma 1.4 8v manual",
+      "veredicto": "Mejor año por dinero",
+      "kind": "ok",
+      "rango": "Onix Joy LS 2018 $8,75M (90.000 km) · Onix LT 2018 $10M (101.000 km) · Prisma 2017 $9,6M-$10,9M",
+      "porque": "Repuestos GM baratos, mecánica simple y correa seca cada 50.000-60.000 km o 6 años. La generación 2017-2018 ofrece autos más nuevos que un Gol o un Classic por la misma plata.",
+      "contra": "2 airbags y sin ESC. Los Onix/Prisma 2017 y primeros 2018 tuvieron 0 estrellas Latin NCAP; desde el 15/01/2018 mejoraron a 3 estrellas. Revisar termostato, bomba de agua, bobinas, A/C y tren delantero.",
+      "nota": "Verificar fecha de fabricación por VIN: idealmente Onix producido desde el 15/01/2018. Evitar el Onix II 2020+ 1.0/1.2 con correa bañada en aceite."
+    },
+    {
+      "modelo": "Renault Sandero / Logan 1.6 manual",
+      "veredicto": "Robusto y barato",
+      "kind": "warn",
+      "rango": "Logan 2017 Authentique $10M (94.800 km) · Sandero/Stepway 2013-2017 ~$9M-$12,5M",
+      "porque": "Muy robusto, amplio y económico de mantener; repuestos Renault accesibles. Un Logan 2017 con 94.800 km a $10M es una de las mejores relaciones año/km del mercado.",
+      "contra": "Seguridad floja (el Sandero/Logan base con 2 airbags tuvo 1 estrella adulto en 2018; con 4 airbags, 0 estrellas en 2024). K7M/K4M usan correa seca (60-80k km o 4-5 años); H4M ya usa cadena. Revisar óxido, suspensión y embrague.",
+      "nota": "Ojo con el Sandero 2022 Zen a $11M con 189.000 km: precio llamativo y kilometraje compatible con uso intensivo. Preferir Logan/Sandero 2015-2017 con correa hecha."
+    },
+    {
+      "modelo": "Peugeot 208 1.5 / 1.6 VTi manual",
+      "veredicto": "Lindo auto, con reparos",
+      "kind": "warn",
+      "rango": "2016 1.6 Allure 115.000 km $8,5M · 2015 1.5 Allure 108.000 km ~$11M",
+      "porque": "Motores aspirados simples y conocidos, diseño y equipamiento; hay unidades 2015-2016 a precio razonable y con menos km que un Corolla viejo.",
+      "contra": "Solo manual y aspirado. Evitar 1.6 THP (GT) y la automática AL4 anterior a 2018. Correa seca cada ~80.000 km o 4-6 años; bobinas, termostato, tren delantero, pantalla y A/C son puntos de control. Repuestos más caros que VW/GM.",
+      "nota": "El 208 II 2021+ con 4 airbags sacó 2 estrellas NCAP; el 208 I con 2 airbags es aún peor en seguridad."
+    },
+    {
+      "modelo": "Toyota Etios 1.5 manual",
+      "veredicto": "Mecánica irrompible, seguridad floja",
+      "kind": "ok",
+      "rango": "$9,9M-$10,6M (2014-2015, 173.000-208.000 km)",
+      "porque": "Motor 2NR cadenero muy durable, bajo consumo y repuestos accesibles; dueños y talleres lo ponen entre los más confiables. Hay un 2015 XLS sedán con 173.000 km a $10M.",
+      "contra": "11-12 años y 170.000-208.000 km; plásticos ruidosos, mala insonorización y solo 2 airbags sin ESP (25,42/34 adulto en NCAP 2019). Service oficial Toyota caro.",
+      "nota": "Si aparece uno bien mantenido y con embrague/tren delantero sanos, es una de las apuestas mecánicas más seguras del rango."
+    },
+    {
+      "modelo": "Chevrolet Classic 1.4 con ABG ABS",
+      "veredicto": "Último recurso confiable",
+      "kind": "warn",
+      "rango": "2014-2016 ~$9,3M-$10,7M según versión · CCA; referencia 2016 $9,17M (La Nación)",
+      "porque": "Mecánica ultra simple, repuestos regalados y bajo costo de mantenimiento; 4,3/5 en Opinautos.",
+      "contra": "Diseño y seguridad obsoletos (2 airbags, sin ESP), frenos flojos y fallas eléctricas/recalentamiento en algunas unidades.",
+      "nota": "Comprar solo versión LS/LT con ABG ABS y revisar refrigeración y electricidad."
+    }
+  ],
+  "trampas_html": "<div class=\"section-head\" style=\"margin-top:28px\"><div class=\"eyebrow\">Donde se esconde la trampa</div><h2>Doce reglas para no comprar un problema</h2><p>Resumen de los avisos trampa que encontramos y de los riesgos mecánicos que más aparecen en foros y talleres.</p></div>\n<div class=\"market-notes\">\n  <div class=\"note-card\"><h3>1. Manual, aspirado, cadena o correa seca</h3><p>Es la combinación más segura para un primer auto y presupuesto ajustado. Si la correa seca no tiene factura del cambio con tensor y bomba, descontar $250.000-$500.000 y hacerlo antes de viajar.</p></div>\n  <div class=\"note-card\"><h3>2. Correa bañada en aceite</h3><p>Onix II 2020+ 1.0/1.2, Ford Ka/EcoSport 1.5 Dragon, Peugeot 208/C3 1.2 PureTech. No son malos motores, pero exigen aceite y mantenimiento estrictos; sin comprobantes, el riesgo de romper el motor es caro.</p></div>\n  <div class=\"note-card\"><h3>3. Cajas para evitar</h3><p>Powershift DPS6 (Fiesta/Focus/EcoSport), i-Motion, AL4 anterior a 2018, THP y CVT sin historial de fluido. Un Fiesta Titanium Powershift 2018 a $9,8M es justo la versión a evitar. Reparar una de estas cajas puede costar más que la diferencia con un auto mejor.</p></div>\n  <div class=\"note-card\"><h3>4. “Anticipos” disfrazados de precio</h3><p>El Cronos 2022 a $7M de Autocosmos era el anticipo (cuotas desde $500.000); el Versa 2014 Acenta de ML a $10M, también. El Yaris 2020 a $15M se publica como anticipo + cuotas. Leer la ficha completa y exigir precio total por escrito.</p></div>\n  <div class=\"note-card\"><h3>5. Deudas que no se ven</h3><p>El Corolla 2010 SE-G a $8,5M suma $2,5M de patentes e infracciones a cargo del comprador: total ~$11M. Pedir informe de dominio, libre deuda de patentes y multas antes de señar.</p></div>\n  <div class=\"note-card\"><h3>6. Kilometraje alto disfrazado de Toyota</h3><p>El Corolla 2013 XLI a $9,8M tiene 558.000 km y fue taxi hasta 2023; el Versa 2018 a US$ 6.000 es ex taxi con GNC y motor funcionando en 3 cilindros y medio. La fama no compensa el desgaste.</p></div>\n  <div class=\"note-card\"><h3>7. Outliers demasiado buenos</h3><p>El Argo 2018 a $10M (mercado $13,5M+), el Onix Joy 2018 a $8,75M o el Sandero 2022 con 189.000 km a $11M pueden ser oportunidades reales, pero exigen doble diligencia: VIN, dominio, policial, escáner y prueba en frío y en ruta.</p></div>\n  <div class=\"note-card\"><h3>8. Ex flota, remís o aplicación</h3><p>Cronos, Etios, Versa, Prisma y algunos Sandero son candidatos típicos de uso intensivo. Señales: 150.000+ km en pocos años, volante/pedales/asiento gastados, GNC o precio muy debajo del mercado.</p></div>\n  <div class=\"note-card\"><h3>9. Seguridad según versión y año</h3><p>No alcanza con el nombre del modelo: Onix/Prisma 2017 y primeros 2018 tuvieron 0 estrellas; desde 15/01/2018, 3 estrellas. El Corolla sumó ESP y 7 airbags en 2017; el Yaris, en MY2021. Verificar ABS, airbags, ESP y VIN.</p></div>\n  <div class=\"note-card\"><h3>10. Service oficial Toyota no es barato</h3><p>Etios $260.900-$515.500; Yaris $330.700-$515.500; Corolla $443.000-$643.100 por service de 10.000 km. Un taller independiente de confianza con aceite y filtros correctos cuesta bastante menos; guardar todas las facturas.</p></div>\n  <div class=\"note-card\"><h3>11. Todo riesgo y ABL mal presupuestados</h3><p>El ABL grava inmuebles, no autos. El todo riesgo suele limitarse a autos de hasta 10 años: para un 2012-2015 probablemente no esté disponible. No incluir esa cobertura en el presupuesto sin cotizarla.</p></div>\n  <div class=\"note-card\"><h3>12. Poca seguridad es la regla en este rango</h3><p>Gol Trend, Onix/Prisma 1.4, Sandero/Logan, 208 I, Etios, Classic y Corolla 2005-2013 tienen 2 airbags y, en general, no tienen ESP. Si la seguridad es prioridad, hay que estirar el presupuesto a $15-18M.</p></div>\n</div>",
+  "costos_intro": "Un auto de $11M no cuesta $11M: hay que sumar transferencia, seguro, patente, VTV, service y un colchón para reparaciones. Supuestos: usado 2012-2018 comprado por $9,5M-$10M, naftero, 1.000 km/mes, CABA/GBA, terceros completo, sin cochera propia. No incluye financiación, peajes, lavado, multas ni una falla grave.",
+  "costos": [
+    {
+      "item": "Seguro: responsabilidad civil (obligatoria)",
+      "rango": "~$25.000-$55.000/mes",
+      "detalle": "Cobertura mínima. En diciembre 2026, la RC para modelos 2024/2025 arrancaba en $17.823/mes a nivel país y $70.001/mes en CABA; un usado de menor valor puede quedar debajo de esos pisos, pero la zona y la edad suman.",
+      "fuente": "Multicotizador / Mi Seguro (dic-2026)",
+      "url": "https://multicotizador.ar/guias/cuanto-cuesta-seguro-todo-riesgo"
+    },
+    {
+      "item": "Seguro: terceros completo",
+      "rango": "~$45.000-$95.000/mes",
+      "detalle": "La cobertura más razonable para un usado. Incluye RC, robo, incendio y, según póliza, granizo y cristales. Para un conductor de 25-29 años se estima +15% sobre la tarifa base; si el carnet es nuevo, algunas aseguradoras aplican recargo de conductor novel.",
+      "fuente": "seguros.dir.ar / Lusttro (dic-2026)",
+      "url": "https://seguros.dir.ar/cuanto-sale-el-seguro/"
+    },
+    {
+      "item": "Seguro: todo riesgo con franquicia",
+      "rango": "~$85.000-$170.000/mes",
+      "detalle": "Suele costar 60-70% más que terceros completo. Para un auto de $10M puede no justificarse; conviene cotizar con franquicia alta (6%) y comparar al menos tres aseguradoras.",
+      "fuente": "segurodeauto.ar (dic-2026)",
+      "url": "https://segurodeauto.ar/terceros-completo-vs-todo-riesgo"
+    },
+    {
+      "item": "Transferencia, sellado e informe de dominio",
+      "rango": "Variable: ~5%-10% del valor del auto",
+      "detalle": "Incluye arancel de transferencia, sellado provincial, informe de dominio, verificación policial y gestoría si se usa. En un aviso de Cronos, el vendedor aclaraba un 10% adicional de transferencia. Pedir presupuesto antes de cerrar.",
+      "fuente": "iProfesional (ago-2026) + aviso ML",
+      "url": "https://www.iprofesional.com/autos/462460-que-auto-podes-comprar-con-10-millones-en-2026"
+    },
+    {
+      "item": "Patente / ABL / VTV",
+      "rango": "Variable según provincia y valuación",
+      "detalle": "Verificar deuda de patentes y multas antes de comprar (libre deuda). La VTV debe estar vigente; si vence pronto, presupuestarla. En CABA/GBA la patente de un usado puede representar varios meses de seguro al año.",
+      "fuente": "DNRPA / iProfesional",
+      "url": "https://www.iprofesional.com/autos/462460-que-auto-podes-comprar-con-10-millones-en-2026"
+    },
+    {
+      "item": "Service inicial y neumáticos",
+      "rango": "Reservar $500.000-$1.500.000",
+      "detalle": "Aceite, filtros, frenos, correas y cubiertas. En un usado de $10M, cambiar las cuatro cubiertas puede ser un golpe fuerte: revisar fecha DOT y dibujo antes de cerrar. Si la correa bañada no tiene comprobante, el cambio preventivo es caro.",
+      "fuente": "iProfesional / Autocosmos",
+      "url": "https://noticias.autocosmos.com.ar/2025/03/11/todo-lo-que-tenes-que-saber-sobre-los-motores-con-correa-banada-en-aceite"
+    },
+    {
+      "item": "Nafta / GNC",
+      "rango": "Según uso: ~8-12 km/l en ciudad",
+      "detalle": "Los 1.3/1.6 son económicos; el 1.8 E.torQ y el Corolla 2.0 consumen más. Un GNC mal instalado o sin habilitación agrega riesgo y resta valor de reventa; el seguro puede subir ~5% si se declara.",
+      "fuente": "Fichas técnicas / seguros.dir.ar",
+      "url": "https://seguros.dir.ar/cuanto-sale-el-seguro/"
+    }
+  ],
+  "costos_nota": "Rangos orientativos de diciembre 2026; no son cotizaciones. A los 26 años ya no suele aplicarse el recargo máximo de menores de 25, pero la prima efectiva depende de antigüedad de licencia, zona, siniestralidad y lugar de guarda: pedir al menos tres cotizaciones. Ejemplo de uso del presupuesto: auto $9,5M + transferencia $420k + inspección $150k + correa/bomba $400k = $10,47M, con ~$530k de margen.",
+  "checklist": [
+    {
+      "t": "Informe de dominio en el DNRPA",
+      "d": "Confirmar titular, deudas, prendas, embargos e inhibiciones. Si hay prenda, debe cancelarse antes de transferir."
+    },
+    {
+      "t": "Verificación policial",
+      "d": "Turno previo; verifican que los números de chasis y motor coincidan con los papeles y que no tengan adulteraciones."
+    },
+    {
+      "t": "Libre deuda de patentes y multas",
+      "d": "Pedir constancia y descontar del precio cualquier deuda pendiente. El aviso del Corolla 2010 relevado tenía $2,5M de deuda."
+    },
+    {
+      "t": "Historial de services y correas",
+      "d": "Pedir comprobantes de aceite, filtros, correa/cadena, caja y embrague. Si no hay historial, presupuestar el service completo."
+    },
+    {
+      "t": "Escáner OBD y airbags",
+      "d": "Leer códigos de motor, caja y airbags; verificar que no estén borrados ni desconectados y que el auto no haya tenido un siniestro grave."
+    },
+    {
+      "t": "Prueba en frío y en ruta",
+      "d": "Arranque en frío, humo, ruidos, temperatura, tirones, frenos, dirección, suspensión y aire acondicionado. Probar en ciudad y en ruta."
+    },
+    {
+      "t": "Revisión mecánica independiente",
+      "d": "Taller de confianza con elevador: fugas, chasis, óxido, tren delantero, frenos, cubiertas (fecha DOT), caja y motor."
+    },
+    {
+      "t": "Transferencia y pago seguro",
+      "d": "Formulario 08, transferencia en el momento, pago bancarizado y no señar sin papeles verificados. Evitar “anticipos” que no son precio total."
+    },
+    {
+      "t": "Seguro antes de sacarlo a la calle",
+      "d": "Cotizar terceros completo o todo riesgo con varias aseguradoras, declarar edad y uso real; si duerme en la calle, decirlo."
+    },
+    {
+      "t": "Reservar un colchón de cierre",
+      "d": "Además del precio, tener 10-15% extra para transferencia, seguro, patente, VTV y primer service."
+    }
+  ],
+  "metodologia": "El informe combina (1) cinco relevamientos paralelos con navegador real el 19 de diciembre de 2026: MercadoLibre Argentina, Facebook Marketplace y grupos, Reddit (55 hilos), otros portales (Autocosmos, Kavak, deRuedas, CarOne, autos.com.ar, DeMotores y OLX) y costos/alternativas; (2) guía de precios de la Cámara del Comercio Automotor (CCA) de diciembre 2026; (3) resultados oficiales de Latin NCAP y notas de equipamiento local; (4) artículos con consultas a ACA, Kavak y talleres. Los precios son de publicación y cambian; las notas de confiabilidad son orientativas.",
+  "limitaciones": "La ubicación del amigo no fue indicada: se relevó Argentina con foco en CABA/GBA. Los conteos de MercadoLibre incluyen avisos en dólares convertidos por la plataforma y pueden variar. Facebook Marketplace se revisó sin login en perfil incógnito, con radio de 64-65 km sobre Buenos Aires; su búsqueda no es exhaustiva, las fechas son relativas y no se contactó a vendedores. Los grupos públicos de Facebook permiten ver feed y algunos comentarios; el grupo privado de Yaris y los grupos brasileños bloqueados solo se leyeron por fragmentos indexados, y los aportes de versiones brasileñas pueden no aplicar a Argentina. Las opiniones de Reddit y grupos son anécdotas, no estadísticas de fallas. Antes de comprar, verificar cada unidad con mecánico y los papeles en el DNRPA.",
+  "fuentes": [],
+  "footer": "Informe preparado el 19 de diciembre de 2026 con navegador real y fuentes públicas. No constituye asesoramiento financiero ni mecánico. Los precios y publicaciones pueden cambiar sin aviso.",
+  "reddit_html": "<div class=\"section-head\" style=\"margin-top:30px\"><div class=\"eyebrow\">Lo que se dice en Reddit · 55 hilos revisados</div><h2>Dueños y entusiastas: coincidencias y peleas</h2><p>Revisión de r/ArAutos y foros de Toyota, Nissan y mecánica. Es evidencia anecdótica y con sesgos (pro-Toyota, anti-Fiat), pero marca patrones útiles a la hora de mirar una unidad.</p></div>\n<div class=\"market-notes\">\n  <div class=\"note-card\"><h3>El consenso en una frase</h3><p>“No te enamores del modelo; enamorate de la unidad y del historial de servicios.” Con $11M la discusión realista es un <strong>Corolla 2005-2010 bien mantenido</strong> vs un <strong>Cronos/Argo 1.8 AT Aisin o 1.3 manual</strong> más nuevo. El Corolla gana en confiabilidad y reventa; el Fiat gana en años y repuestos, pero pierde en seguridad.</p></div>\n  <div class=\"note-card\"><h3>Fiat Argo y Cronos</h3><p>Defienden la mecánica (1.3 Firefly con cadena, 1.8 E.torQ + caja Aisin) y los repuestos baratos. Critican la seguridad (2 airbags en versiones base), que el 1.3 manual se queda corto en ruta y que el 1.3 CVT es lento y consume mucho en ciudad. La pantalla y la calidad interior se cuestionan seguido.</p></div>\n  <div class=\"note-card\"><h3>Toyota Yaris y Corolla</h3><p>El Corolla es el estándar de confiabilidad: la 9ª gen (2005-2008, 1ZZ-FE) es muy robusta pero vieja y sin ESP; la 10ª (2009-2013) tampoco tiene ESP; el restyling 2017 sumó ESP y 7 airbags. El Yaris es confiable pero está sobrevalorado; su CVT es lenta y ruidosa, y el deseable es MY2021+ con 7 airbags. La CVT de Corolla pide fluido cada ~60.000 km.</p></div>\n  <div class=\"note-card\"><h3>Nissan Versa y alternativas</h3><p>El Versa 1.6 es robusto y amplio, con repuestos más caros que Fiat/Toyota. El viejo 4AT es simple; la CVT nueva está cuestionada y exige historial. Etios, Gol Trend, Onix/Prisma 1.4, Palio/Siena 1.4 y Focus manual aparecen como opciones simples; Fluence/Mégane 2.0 dan “más auto” pero piden un comprador paciente.</p></div>\n</div>\n<p class=\"footnote\">Hilos citados: <a href=\"https://www.reddit.com/r/ArAutos/comments/1wcr3nw/es_un_buen_auto_el_fiat_cronos/\" target=\"_blank\" rel=\"noopener\">¿Es buen auto el Fiat Cronos?</a> · <a href=\"https://www.reddit.com/r/ArAutos/comments/1dsyd1h/cu%C3%A1l_es_la_posta_sobre_el_fiat_argo/\" target=\"_blank\" rel=\"noopener\">¿Cuál es la posta sobre el Fiat Argo?</a> · <a href=\"https://www.reddit.com/r/ArAutos/comments/1uwn9b0/vale_la_pena_un_yaris_2019_con_90_mil_km/\" target=\"_blank\" rel=\"noopener\">¿Vale la pena un Yaris 2019?</a> · <a href=\"https://www.reddit.com/r/ArAutos/comments/1dts64p/corolla_con_caja_autom%C3%A1tica_es_buena_idea_o_es/\" target=\"_blank\" rel=\"noopener\">Corolla automático: ¿buena idea?</a> · <a href=\"https://www.reddit.com/r/ArAutos/comments/1b5a3q4/how_bad_are_nissan_versa_cvts/\" target=\"_blank\" rel=\"noopener\">¿Qué tan malas son las CVT del Versa?</a> · <a href=\"https://www.reddit.com/r/ArAutos/comments/1y3mgw5/que_auto_recomiendan_prespuesto_10_millones/\" target=\"_blank\" rel=\"noopener\">¿Qué auto recomiendan con $10M?</a></p>\n\n<div class=\"section-head\" style=\"margin-top:34px\"><div class=\"eyebrow\">Grupos de Facebook · 8 grupos identificados</div><h2>Lo que consultan dueños y mecánicos en los grupos</h2><p>Grupos públicos relevados sin login (Club Fiat Cronos Argentina 80,2K; Club del Corolla de Argentina 91,4K; club Nissan Versa argentina 11,1K; TOYOTA YARIS ARGENTINA 8,4K; Argo Clube de Brasil 59,8K). El grupo de Yaris de 22,6K es privado y solo se leyó por fragmentos indexados.</p></div>\n<div class=\"market-notes\">\n  <div class=\"note-card\"><h3>Fiat Argo (Argo Clube, Brasil)</h3><p>El 1.3 manual acumula comentarios conformes (“zero problema”); el GSR automatizado concentra quejas (“só esse câmbio que não presta”). En hilos de fallas aparecen pérdida de aceite detrás del motor (varios la atribuyen al sensor de presión), estalos en la dirección, consumo de aceite en algunas unidades y soportes de motor vencidos. Son versiones brasileñas: confirmar motor y caja de la unidad argentina.</p></div>\n  <div class=\"note-card\"><h3>Fiat Cronos (grupo argentino)</h3><p>Consultas por 1.8 AT que a veces no arranca con error 1277-00, ruido de caja de dirección en 1.3 2022, ruido de pedal/crapodina en 1.3 con 60.000 km, falla de bobina y batería de vida corta en 1.8. También se comenta que el consumo urbano del 1.8 “asusta un poco”. No hay consenso 1.3 vs 1.8: el 1.3 se ve suficiente para uso mixto; el 1.8 se prefiere para ruta.</p></div>\n  <div class=\"note-card\"><h3>Toyota Yaris y Corolla</h3><p>En Yaris predominan consultas puntuales (luz de temperatura, ruido de puerta 2022/2023, alerta de frenado autónomo, altura baja) y se confirma que es cadenero. En Corolla no surgió una falla grave recurrente: vibración al salir en un 2017 CVT (cubiertas, llantas, discos, ejes), calefacción de un solo lado en un 2013 y desgaste/consumo de aceite en los 2004-2012.</p></div>\n  <div class=\"note-card\"><h3>Nissan Versa (club argentino)</h3><p>La CVT divide aguas: un hilo de Exclusive 2023 la defiende como “de las cajas más básicas, viejas y confiables”; otro distingue las CVT de las automáticas de convertidor de par, más simples y reparables. En un grupo brasileño, un dueño reportó CVT rota a 110.000 km con reparación superior a R$ 10.000 y caja nueva R$ 35.000 (2024).</p></div>\n</div>\n<p class=\"footnote\">Grupos e hilos: <a href=\"https://www.facebook.com/groups/332647650553622/\" target=\"_blank\" rel=\"noopener\">Club Fiat Cronos Argentina</a> · <a href=\"https://www.facebook.com/groups/1903419939944114/\" target=\"_blank\" rel=\"noopener\">Argo Clube</a> · <a href=\"https://www.facebook.com/groups/364188270440645/\" target=\"_blank\" rel=\"noopener\">Club del Corolla de Argentina</a> · <a href=\"https://www.facebook.com/groups/1624650347843004/\" target=\"_blank\" rel=\"noopener\">club Nissan Versa argentina</a> · <a href=\"https://www.facebook.com/groups/802851430646516/\" target=\"_blank\" rel=\"noopener\">TOYOTA YARIS ARGENTINA</a> · <a href=\"https://www.facebook.com/groups/2002333329882276/\" target=\"_blank\" rel=\"noopener\">Club Toyota Yaris Argentina (privado)</a>. Las opiniones son reportes de usuarios, no estadísticas de falla.</p>",
+  "automaticos_html": "<section id=\"automaticos\" class=\"section\">\n  <div class=\"section-head\">\n    <div class=\"eyebrow\">Si el automático es excluyente</div>\n    <h2>Automático por ≤ $11M: sí, pero más viejo, más caminado y con más riesgo</h2>\n    <p>Con $11M no aparece una automática moderna y segura: las opciones son cajas de convertidor de par antiguas (4AT/AT6), con autos de 2008-2018 y 175.000-270.000 km. Las CVT buenas (Yaris, Corolla, Versa 2020+) y el AT6 Aisin del Argo/Cronos arrancan más arriba. Si el automático es condición, este es el orden de prioridad.</p>\n  </div>\n  <div class=\"market-notes\">\n    <div class=\"note-card\"><h3>1. Mejor apuesta ≤ $11M: Prisma 1.4 LTZ AT6 2014</h3><p><strong>$10,9M · 205.000 km · CABA · particular.</strong> Caja automática de convertidor AT6 (no CVT ni Powershift). El aviso dice: comprado con 40.000 km, aceite y filtro de caja a los 190.000 km, correa a los 175.000 km, tren delantero y amortiguadores a los 180.000 km, cubiertas con 8.000 km, papeles al día. Es la opción con mantenimiento más documentado que encontramos. Ojo: seguridad vieja (2 airbags; sin ESP en la versión testeada por Latin NCAP) y revisar caja, refrigerante y corrosión. <a href=\"https://auto.mercadolibre.com.ar/MLA-2314587363-chevrolet-prisma-14-ltz-at-98cv-_JM\" target=\"_blank\" rel=\"noopener\">Ver aviso</a>.</p><p class=\"small muted\">Otra con pocos km: Chevrolet Sonic LTZ 1.6 AT 2012, 85.900 km, $10M en San Martín (deRuedas); revisar caja y repuestos. Hay un Prisma 2019 LTZ AT a $10,79M, pero 233.500 km, GNC y “listo para trabajar en apps”: huele a uso intensivo.</p></div>\n    <div class=\"note-card\"><h3>2. La caja más confiable: Corolla 4AT 2008-2011</h3><p><strong>$8,5M-$10,8M · 175.000-245.000 km.</strong> La 4AT de convertidor de par es lenta y gasta, pero es la automática más simple y duradera del rango. En Facebook: <strong>2008 XEI AT a $8,5M en CABA</strong>. En ML: 2008 SE-G AT 220.000 km a $11M; 2007 SE-G AT 175.000 km a $10,83M en CABA; 2011 XEI AT Pack 220.000 km a $8,79M, pero está en Chubut. El 2010 SE-G AT de $8,5M suma $2,5M de patentes y multas: total ~$11M. Sin ESP y con seguridad de otra época.</p></div>\n    <div class=\"note-card\"><h3>3. Versa viejo 4AT: simple, pero caminado</h3><p><strong>$9,5M-$10,5M · 180.000-270.000 km.</strong> La 4AT de convertidor es más simple y reparable que la CVT nueva. Opciones: 2018 Advance AT 270.000 km a $10,5M (motor de 70.000 km, caja con service reciente) y 2018 GNC AT 180.000 km a $9,9M en CABA. Menos riesgo de caja que una CVT, pero kilometraje alto, GNC a revisar y seguridad vieja. El 2017 Sense MT a $9,5M es manual: no sirve si el automático es excluyente.</p></div>\n    <div class=\"note-card\"><h3>4. Si puede estirar: AT6 Aisin o Corolla CVT</h3><p><strong>Cronos/Argo 1.8 AT6 Aisin: publicados desde ~$16M-$17,2M.</strong> Es la mejor automática para el uso diario: convertidor de par, robusta y sin las dudas de una CVT. Ojo: el “Cronos AT6 a $13,99M” es un anticipo; el contado es $19,99M + gastos. <strong>Corolla 2014+ CVT:</strong> desde ~$13,4M según CCA (2014 XLI CVT), pero el deseable es <strong>2017+</strong> (7 airbags + ESP) desde ~$16,8M, con fluido de caja cada ~60.000 km. <strong>Yaris CVT:</strong> desde $17,99M (2017, 91.000 km); el bueno es MY2021+ con 7 airbags. <strong>Versa 2020+ CVT:</strong> desde ~$18M, solo con historial de fluido.</p></div>\n  </div>\n  <div class=\"callout callout-light\"><strong>Evitar en automático:</strong> Ford Fiesta/Focus/EcoSport Powershift, Peugeot 208/Citroën con AL4 anterior a 2018, cajas i-Motion, CVT Nissan sin comprobantes de fluido y cualquier “anticipo” disfrazado de precio (el Versa 2014 Acenta AT de $10M en ML es solo el anticipo; el de $7M tiene la caja fallando). Probar la caja en frío, en caliente, saliendo desde detenido y a 40-60 km/h; pedir factura de aceite/filtro de caja y escanear códigos antes de señar.</div>\n</section>"
+}
