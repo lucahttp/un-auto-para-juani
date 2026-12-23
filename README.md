@@ -8,10 +8,10 @@ Investigación de mercado para elegir un auto usado confiable para Juani (26 añ
 
 ## Qué responde el escenario $20M (vigente)
 
-- **¿Qué automáticas entran?** Fiat Argo 1.8 Precision AT 2020, Toyota Corolla 2017+ XEI/XLI AT/CVT, Nissan Versa 2020+ CVT, Chevrolet Onix II 1.0T AT, Fiat Cronos 2021 1.8 AT6 / 2023 1.3 CVT, VW Polo 2019-2021 AT y Toyota Yaris 2018 S CVT.
-- **Ranking real:** las unidades buenas y verificables se concentran en **$18M-$20M**; las más nuevas con pocos km (Corolla 2018-2020 CVT, Yaris 2021+ CVT, Onix Plus low km) suelen pedir **$21M-$25M**.
-- **Joyas y trampas:** Argo 1.8 AT 2020 (58.000 km, $19,5M, Córdoba), Corolla 2017 XEI Pack CVT (83.200 km, $20M + $750.000 de deuda), Onix 2020 1.0T AT ($18M, correa bañada), Versa 2021 Advance AT ($19,75M), Cronos 2023 CVT ($19,3M), Yaris 2018 S CVT ($18,5M, 189.000 km). Los “Cronos/Argo 2024 a $15M” son **solo financiado**; el Yaris 2021 XS publicado a $20M tiene contado **$21,8M**.
-- **Manuales:** Corolla 2017 XLI manual 167.000 km ($19,8M), Yaris 2019 XS manual ($17,99M) y opciones más baratas con seguridad vieja.
+- **¿Qué automáticas entran?** Fiat Argo 1.8 Precision AT 2018 (Kavak, 31.387 km, $18,68M), Toyota Corolla 2017+ XEI/XEI Pack CVT/AT, VW Virtus 1.6 MSI AT 2019 (72.000 km por $19,04M o 50.000 km por $20M), Chevrolet Onix Plus 1.0T Premier AT 2020-21, Onix 1.4 LTZ AT 2019 (35.300 km, $18M), Fiat Cronos 1.8 Precision AT6 2021 (Kavak, 88.027 km, $18,78M), Cruze 1.4T LTZ AT 2019, Cronos 2023 1.3 CVT y Nissan Versa 2020+ CVT.
+- **Ranking real:** las unidades buenas y verificables se concentran en **$18M-$20M**. **No hay Corolla 2018+ de contado ≤ $20M** (piso ~$21,1M) ni **Yaris 2021+ CVT** (solo una Yaris 2018 S CVT con 189.000 km a $18,5M); los autos 2022-2024 baratos son casi todos anticipos o planes.
+- **Joyas y trampas:** Argo 2018 Precision AT de Kavak (31.387 km, $18,68M), Corolla 2017 XEI Pack CVT (83.200 km, $20M + $750.000 de deuda), Virtus 1.6 AT (50.000-72.000 km), Onix Plus 1.0T AT ($19,3M-$19,5M, correa bañada), Onix 1.4 LTZ AT 2019 (35.300 km, $18M, seguridad vieja). Los 208 “baratos” de Nexo son solo financiación y el 208 2024 de $13,5M es un plan de ahorro; los Cronos/Argo 2024 a $15M son **solo financiado**; el Yaris 2021 XS publicado a $20M tiene contado **$21,8M**; el Cruze 2020 Premier de $19M tiene **$2M de deuda** (real ~$21M).
+- **Manuales:** Nissan Versa 2020 1.6 MT (Sense 55.000 km por $19M en CABA; Advance 63.500 km por $18,99M en Córdoba), Corolla 2017 XLI manual 167.000 km ($19,8M), Duster 2019 Expression MT 62.000 km ($16,9M), 208 Active 2018 ($13,4M) y Yaris 2019 XS ($17,99M).
 
 ## Qué responde el análisis original ($11M, se conserva como referencia)
 
@@ -20,7 +20,7 @@ Investigación de mercado para elegir un auto usado confiable para Juani (26 añ
 - **SUV, familiares, pickups y chinas:** qué hay realmente ≤ $11M (EcoSport 2.0 manual, Duster 1.6 manual, Spin, Suran) y qué conviene evitar.
 - **Confiabilidad, seguridad y costos:** Latin NCAP, fallas comunes, versiones a evitar, seguro, patente, VTV, transferencia y caja automática.
 - **Automático ≤ $11M:** Cruze 1.8 LTZ AT 2013, Prisma 1.4 LTZ AT6 2014, Corolla 4AT, Versa 4AT/Sonic AT.
-- **Avisos reales:** 97 publicaciones relevadas con navegador (19 y 23 de diciembre de 2026) en MercadoLibre, Facebook Marketplace, Autocosmos, Kavak y deRuedas, incluyendo alertas por anticipos, deudas, caja rota o kilometraje extremo.
+- **Avisos reales:** 119 publicaciones relevadas con navegador (19 y 23 de diciembre de 2026) en MercadoLibre, Facebook Marketplace, Autocosmos, Kavak y deRuedas, incluyendo alertas por anticipos, deudas, caja rota o kilometraje extremo.
 
 ## Contenido del repositorio
 
@@ -28,7 +28,7 @@ Investigación de mercado para elegir un auto usado confiable para Juani (26 añ
 |---|---|
 | `index.html` | Sitio estático autocontenido (HTML + CSS) publicado con GitHub Pages. |
 | `informe-autos.html` | Copia del informe para enlaces locales. |
-| `avisos-relevados.csv` | Los 97 avisos relevados: fuente, modelo, versión, año, km, precio, ubicación, vendedor, alerta y URL. |
+| `avisos-relevados.csv` | Los 119 avisos relevados: fuente, modelo, versión, año, km, precio, ubicación, vendedor, alerta y URL. |
 | `datos/informe.json` | Contenido estructurado del informe principal. |
 | `datos/avisos_extra.json`, `datos/fuentes_extra.json`, `datos/costos_extra.json` | Avisos, fuentes y costos del informe principal. |
 | `datos/radar_ml.json` | Escaneo de 63 modelos de 25 marcas en MercadoLibre (≤ $11M). |

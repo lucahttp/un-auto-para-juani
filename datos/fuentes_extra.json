@@ -622,5 +622,125 @@
     "titulo": "MercadoLibre · Nissan Tiida 1.8 Visia 2014 (140.000 km, US$ 5.500)",
     "url": "https://auto.mercadolibre.com.ar/MLA-2347104127",
     "nota": "Particular, Pilar; “excelente mecánica e interior”, detalles de chapa."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Toyota Corolla + 7 airbags (2017) — 5 estrellas",
+    "url": "https://latinncap.com/es/resultado/95/toyota-corolla-+-7-airbags",
+    "nota": "5 estrellas adulto e infantil; base del Corolla 2017+ con 7 airbags y ESP."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Toyota New Corolla + 7 airbags (2019) — 5 estrellas",
+    "url": "https://latinncap.com/es/resultado/137/toyota-new-corolla-+-7-airbags",
+    "nota": "5 estrellas; confirma la seguridad del Corolla 2017-2019."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Chevrolet Cruze + 6 airbags (desde 21/05/2019) — 5 estrellas",
+    "url": "https://latinncap.com/es/resultado/126/chevrolet-cruze-+-6-airbags",
+    "nota": "Solo versiones con 6 airbags desde esa fecha; el Cruze 2018 LT tiene 4 airbags."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Volkswagen Virtus + 4 airbags — 5 estrellas",
+    "url": "https://latinncap.com/es/resultado/volkswagen-virtus-4-airbags",
+    "nota": "Virtus 2018 con 4 airbags y ESP; no aplica al 1.0 TSI DSG ni a versiones base sin ESP."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "Latin NCAP · Jeep Renegade + 2 airbags (2023) — 1 estrella",
+    "url": "https://latinncap.com/es/resultado/177/jeep-renegade-+-2-airbags",
+    "nota": "Versión Sport base con 2 airbags; la Longitude suma 5 airbags y 7 en total."
+  },
+  {
+    "tipo": "Seguridad",
+    "titulo": "16 Válvulas · Lanzamiento Corolla 2017 con ESP y 7 airbags",
+    "url": "https://www.16valvulas.com.ar/lanzamiento-el-nuevo-toyota-corolla-con-esp-llego-a-la-argentina/",
+    "nota": "Control de estabilidad y 7 airbags de serie en toda la gama."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "CarsDrive · Fiat Cronos Precision 2023 1.3 CVT: solo 2 airbags",
+    "url": "https://carsdrive.com.ar/pruebas/review-fiat-cronos-precision-2023-1-3-con-caja-automatica-cvt",
+    "nota": "Desde 2023 el Cronos perdió airbags laterales; CVT Aisin K312 y cadena."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Quatro Rodas · Toyota Corolla usado 2014-2019: CVT y mantenimiento",
+    "url": "https://quatrorodas.abril.com.br/carros-usados/guia-compra-toyota-corolla-usado-2014-2019",
+    "nota": "CVT Toyota confiable con fluido al día; revisar historial."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "R7 · Onix usado: correa bañada en aceite y costo de mantenimiento",
+    "url": "https://noticias.r7.com/prisma/autos-carros/onix-usado-ano-de-fabricacao-muda-plano-e-custo-de-manutencao-22122026",
+    "nota": "Correa húmeda en Onix 1.0T/1.2; intervalos largos solo con aceite correcto."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Autoesporte · Onix/Tracker: qué cambió con la correa húmeda",
+    "url": "https://autoesporte.globo.com/servicos/noticia/2025/08/que-mudou-correia-banhada-oleo-chevrolet-onix-tracker.ghtml",
+    "nota": "Riesgos de degradación de correa y exigencia de aceite Dexos."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Autoblog · Crítica Ford EcoSport 2018: caja 6F, ya no Powershift",
+    "url": "https://autoblog.com.ar/critica-ford-ecosport-2018",
+    "nota": "EcoSport 2018+ usa automática 6F de convertidor; el 1.5 Dragon mantiene correa húmeda."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Autoesporte · Volkswagen Virtus: problemas y defectos comunes",
+    "url": "https://autoesporte.globo.com/servicos/noticia/2024/11/volkswagen-virtus-problemas-defeitos-comuns-seda-compacto.ghtml",
+    "nota": "Reportes de fisura en eje trasero; revisar en Virtus/Polo."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "AutodataAR · Peugeot 208 1.2 PureTech y correa húmeda",
+    "url": "https://www.autodataar.com/nota/peugeot-208-puretech-que-versiones-usan-la-correa-que-puede-fallar",
+    "nota": "El 1.2 PureTech usa correa bañada en aceite; el 208 II con 4 airbags sacó 2★ NCAP."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "Quatro Rodas · Fiat Cronos 1.3 CVT: caja Aisin y cadena",
+    "url": "https://quatrorodas.abril.com.br/testes/teste-fiat-cronos-1-3-cvt-qualidades-defeitos-consumo",
+    "nota": "CVT Aisin K312 y motor cadenero; lento y gastador en ciudad."
+  },
+  {
+    "tipo": "Confiabilidad y mecánica",
+    "titulo": "AutoPapo · Cajas Aisin: K312 en Cronos 1.3 y Yaris",
+    "url": "https://autopapo.com.br/noticia/cambios-automaticos-disponiveis-brasil",
+    "nota": "Misma familia de CVT Aisin usada por Fiat 1.3 CVT y Toyota Yaris."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Toyota Corolla 2017 automáticos ≤ $20M",
+    "url": "https://autos.mercadolibre.com.ar/toyota/corolla/2017/automatica/_OrderId_PRICE_PriceRange_10000000-20000000_ITEM*CONDITION_2230581_NoIndex_True",
+    "nota": "Corolla 2017 XEI Pack CVT 83.200 km $20M (+$750k deuda) y XEI AT 220.000 km $19M."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Fiat Argo 1.8 Precision AT 2018 (Kavak, 31.387 km, $18.677.953)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-4251796016-fiat-argo-18-precision-auto-_JM",
+    "nota": "Contado explícito, 7 días/300 km de prueba; 4 airbags + ESP."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Chevrolet Onix 1.4 LTZ AT 2019 (35.300 km, $18M, La Matanza)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-2382974119-chevrolet-onix-14-ltz-at-98cv-_JM",
+    "nota": "Particular, libre de deuda, VTV 2027; 2 airbags sin ESP."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · VW Virtus 1.6 Comfortline AT 2019 (50.000 km, $20M, CABA)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-2380008737-volkswagen-virtus-16-comfortline-at-_JM",
+    "nota": "Único dueño; 4 airbags + ESP y 5★ NCAP; 3 meses publicado."
+  },
+  {
+    "tipo": "Avisos y mercado",
+    "titulo": "MercadoLibre · Nissan Versa 1.6 Sense MT 2020 (55.000 km, $19M, CABA)",
+    "url": "https://auto.mercadolibre.com.ar/MLA-4353389394-nissan-versa-16-sense-mt-_JM",
+    "nota": "Manual, 6 airbags + ESP, service completo y cubiertas nuevas; Masiv Motors."
   }
 ]
