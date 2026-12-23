@@ -1,40 +1,44 @@
 # Un auto para Juani
 
-Investigación de mercado para elegir un auto usado confiable por **menos de $11.000.000** en Argentina (diciembre 2026), pensada para un conductor de 26 años que busca su primer auto.
+Investigación de mercado para elegir un auto usado confiable para Juani (26 años, primer auto) en Argentina.
 
 **Sitio publicado:** https://lucahttp.github.io/un-auto-para-juani/
 
-## Qué responde
+> **Actualización 23-dic-2026:** el presupuesto se amplió de **$11.000.000 a $20.000.000**. El sitio ahora abre con el escenario **$20M** (nuevo ranking de automáticas, avisos reales, trampas y qué cambia respecto de $11M) y conserva el análisis original de **$11M** más abajo como referencia.
+
+## Qué responde el escenario $20M (vigente)
+
+- **¿Qué automáticas entran?** Fiat Argo 1.8 Precision AT 2020, Toyota Corolla 2017+ XEI/XLI AT/CVT, Nissan Versa 2020+ CVT, Chevrolet Onix II 1.0T AT, Fiat Cronos 2021 1.8 AT6 / 2023 1.3 CVT, VW Polo 2019-2021 AT y Toyota Yaris 2018 S CVT.
+- **Ranking real:** las unidades buenas y verificables se concentran en **$18M-$20M**; las más nuevas con pocos km (Corolla 2018-2020 CVT, Yaris 2021+ CVT, Onix Plus low km) suelen pedir **$21M-$25M**.
+- **Joyas y trampas:** Argo 1.8 AT 2020 (58.000 km, $19,5M, Córdoba), Corolla 2017 XEI Pack CVT (83.200 km, $20M + $750.000 de deuda), Onix 2020 1.0T AT ($18M, correa bañada), Versa 2021 Advance AT ($19,75M), Cronos 2023 CVT ($19,3M), Yaris 2018 S CVT ($18,5M, 189.000 km). Los “Cronos/Argo 2024 a $15M” son **solo financiado**; el Yaris 2021 XS publicado a $20M tiene contado **$21,8M**.
+- **Manuales:** Corolla 2017 XLI manual 167.000 km ($19,8M), Yaris 2019 XS manual ($17,99M) y opciones más baratas con seguridad vieja.
+
+## Qué responde el análisis original ($11M, se conserva como referencia)
 
 - **¿Entran sus favoritos?** Fiat Argo, Fiat Cronos, Toyota Yaris, Toyota Corolla y Nissan Versa bajo el tope de $11M.
 - **Radar ampliado:** 63 modelos de 25 marcas escaneados en MercadoLibre, con las joyas ocultas (Fiesta Kinetic manual full, Peugeot 408 2.0 manual, Renault Fluence 2.0 Privilege manual, Chevrolet Cruze 1.8, Ford Focus manual, Nissan Tiida, VW Suran/Voyage, Mégane III, Honda Civic 8ª gen y más).
-- **SUV, familiares, pickups y chinas:** qué hay realmente ≤ $11M (EcoSport 2.0 manual, Duster 1.6 manual, Spin, Suran) y qué conviene evitar (Chery Tiggo, Tucson CRDi, Kia Sportage vieja, Lancer CVT, furgones y pickups como primer auto).
-- **Confiabilidad:** fallas comunes y versiones a evitar según Reddit, grupos públicos de Facebook y fuentes técnicas (Powershift, THP, AL4, i-Motion, Dualogic, correa bañada en aceite, caja 6T40 del Cruze, etc.).
-- **Seguridad:** resultados de Latin NCAP y equipamiento real (airbags, ESP) por versión y año en Argentina.
-- **Automático o manual:** opciones automáticas reales ≤ $11M (Cruze 1.8 LTZ AT 2013, Prisma LTZ AT6 2014, Corolla 4AT, Versa 4AT, Sonic AT) y qué evitar. El Cruze LTZ gana en seguridad y confort, pero exige revisar la caja 6T40, la refrigeración y el recall de Takata; el Prisma es más simple y barato de mantener.
-- **Costos:** seguro, patente, VTV, transferencia, service, combustible y caja automática.
-- **Avisos reales:** 81 publicaciones relevadas con navegador el 19/12/2026 en MercadoLibre, Facebook Marketplace, Autocosmos, Kavak y deRuedas, incluyendo alertas por anticipos, deudas, caja rota o kilometraje extremo.
-
-## Hallazgo principal
-
-Con $11M no se consigue una unidad reciente y segura de los cinco favoritos. En MercadoLibre no había Yaris ni Cronos ≤ $11M, solo un Argo con daño de granizo; en Facebook aparecieron un Argo 2019 con 44.000 km a $10,5M y un Corolla 2015 XLI a $9,8M como excepciones a revisar. Las versiones deseables (Cronos MY2020+, Corolla 2017+, Yaris 2021+, Versa 2020+) arrancan entre $15M y $18M.
-
-Al ampliar la búsqueda, las mejores relaciones seguridad/precio/confiabilidad aparecen en usados 2011-2015: **Ford Fiesta Kinetic 1.6 manual full** (7 airbags + ESP), **Peugeot 408 2.0 manual**, **Renault Fluence 2.0 Privilege manual**, **Chevrolet Cruze 1.8 manual / LTZ AT**, **Ford Focus manual**, **Nissan Tiida 1.8 manual** y **VW Suran/Voyage manual**. La mayoría de las oportunidades en dólares estaban publicadas en USD (referencia oficial $1.650; en la práctica se pagan a otro tipo de cambio).
+- **SUV, familiares, pickups y chinas:** qué hay realmente ≤ $11M (EcoSport 2.0 manual, Duster 1.6 manual, Spin, Suran) y qué conviene evitar.
+- **Confiabilidad, seguridad y costos:** Latin NCAP, fallas comunes, versiones a evitar, seguro, patente, VTV, transferencia y caja automática.
+- **Automático ≤ $11M:** Cruze 1.8 LTZ AT 2013, Prisma 1.4 LTZ AT6 2014, Corolla 4AT, Versa 4AT/Sonic AT.
+- **Avisos reales:** 97 publicaciones relevadas con navegador (19 y 23 de diciembre de 2026) en MercadoLibre, Facebook Marketplace, Autocosmos, Kavak y deRuedas, incluyendo alertas por anticipos, deudas, caja rota o kilometraje extremo.
 
 ## Contenido del repositorio
 
 | Archivo | Descripción |
 |---|---|
-| `index.html` | Sitio estático autocontenido (HTML + CSS, sin dependencias externas) publicado con GitHub Pages. |
+| `index.html` | Sitio estático autocontenido (HTML + CSS) publicado con GitHub Pages. |
 | `informe-autos.html` | Copia del informe para enlaces locales. |
-| `avisos-relevados.csv` | Los 81 avisos relevados: fuente, modelo, versión, año, km, precio, ubicación, vendedor, alerta y URL. |
+| `avisos-relevados.csv` | Los 97 avisos relevados: fuente, modelo, versión, año, km, precio, ubicación, vendedor, alerta y URL. |
 | `datos/informe.json` | Contenido estructurado del informe principal. |
 | `datos/avisos_extra.json`, `datos/fuentes_extra.json`, `datos/costos_extra.json` | Avisos, fuentes y costos del informe principal. |
-| `datos/radar_ml.json` | Escaneo de 63 modelos de 25 marcas en MercadoLibre (avisos ≤ $11M, automáticos, piso y ejemplo). |
-| `datos/avisos_ampliados.json` | Avisos verificados del radar ampliado (se incluyen en el CSV). |
+| `datos/radar_ml.json` | Escaneo de 63 modelos de 25 marcas en MercadoLibre (≤ $11M). |
+| `datos/avisos_ampliados.json` | Avisos verificados del radar ampliado. |
 | `datos/radar_html.txt` | Bloque HTML generado del radar ampliado. |
+| `datos/avisos_veinte.json` | Avisos verificados del escenario $20M (se incluyen en el CSV). |
+| `datos/veinte_html.txt` | Bloque HTML generado del escenario $20M. |
 | `datos/cca_dic2026_extraido.json` | Tabulación propia de la guía CCA de diciembre 2026. |
 | `notas/contexto-mercado-seguridad.md` | Notas de respaldo (precios CCA, Latin NCAP, equipamiento y mecánica). |
+| `scripts/build_veinte.py` | Generador del bloque del escenario $20M. |
 | `scripts/build_radar.py` | Generador del bloque del radar ampliado. |
 | `scripts/build_informe.py` | Generador del HTML final y del CSV. |
 
@@ -43,19 +47,20 @@ Al ampliar la búsqueda, las mejores relaciones seguridad/precio/confiabilidad a
 Requiere Python 3.10+ (sin dependencias externas para el build; la extracción original de CCA usó `pdfplumber`).
 
 ```bash
+python scripts/build_veinte.py
 python scripts/build_radar.py
 python scripts/build_informe.py
 cp informe-autos.html index.html
 ```
 
-`build_informe.py` lee `datos/informe.json`, los archivos `*_extra.json`, `datos/avisos_ampliados.json` y `datos/radar_html.txt` si existen.
+`build_informe.py` lee `datos/informe.json`, los archivos `*_extra.json`, `datos/avisos_ampliados.json`, `datos/avisos_veinte.json`, `datos/radar_html.txt` y `datos/veinte_html.txt` si existen.
 
 ## Metodología y alcance
 
-- Relevamiento con navegador real el **19 de diciembre de 2026**, en ocho frentes paralelos: MercadoLibre, Facebook Marketplace y grupos, Reddit (55 hilos), otros portales (Autocosmos, Kavak, deRuedas, CarOne, autos.com.ar, DeMotores y OLX), costos/alternativas y una ampliación a 63 modelos de 25 marcas (hatchbacks, sedanes, SUV, familiares, pickups livianas y marcas chinas).
-- Zona: Argentina con foco en **CABA/GBA**; Facebook Marketplace con radio de 64-65 km sobre Buenos Aires. La ubicación del comprador no fue confirmada.
+- Relevamiento con navegador real el **19 y 23 de diciembre de 2026**, con frentes paralelos: MercadoLibre, Facebook Marketplace y grupos, Reddit, otros portales (Autocosmos, Kavak, deRuedas, CarOne, autos.com.ar, DeMotores y OLX), costos/alternativas, radar ampliado a 63 modelos de 25 marcas y actualización de presupuesto a $20M.
+- Zona: Argentina con foco en **CABA/GBA**; algunos avisos del escenario $20M están en Córdoba, Corrientes o Santa Fe y se indica en cada caso. La ubicación del comprador no fue confirmada.
 - Los precios son de **publicación**, no de cierre, y pueden cambiar. No se contactaron vendedores ni se verificó documentación o estado mecánico de las unidades.
-- El radar ampliado se basa principalmente en MercadoLibre y en una muestra de avisos abiertos: no es un censo. Los pisos observados pueden incluir avisos en USD, anticipos o unidades con problemas; cada caso relevante está aclarado en el informe.
+- Las etiquetas de “Anticipo de $X” o “solo financiado” de MercadoLibre pueden significar que el precio publicado no es el total de contado; cada aviso relevante lo aclara.
 - Las opiniones de Reddit y grupos de Facebook son anécdotas, no estadísticas de fallas. Los resultados de Latin NCAP corresponden a configuraciones y protocolos concretos y pueden diferir del equipamiento argentino.
 - No constituye asesoramiento financiero, legal ni mecánico. Antes de comprar: informe de dominio, libre deuda, verificación policial, inspección mecánica y escaneo OBD.
 

@@ -66,10 +66,15 @@ def main():
                 d[extra_key] = extra
     amp_path = ROOT / "datos" / "avisos_ampliados.json"
     avisos_ampliados = json.loads(amp_path.read_text(encoding="utf-8")) if amp_path.exists() else []
-    csv_avisos = list(d.get("avisos", [])) + list(avisos_ampliados)
+    veinte_path = ROOT / "datos" / "avisos_veinte.json"
+    avisos_veinte = json.loads(veinte_path.read_text(encoding="utf-8")) if veinte_path.exists() else []
+    csv_avisos = list(d.get("avisos", [])) + list(avisos_ampliados) + list(avisos_veinte)
     radar_path = ROOT / "datos" / "radar_html.txt"
     if radar_path.exists():
         d["radar_html"] = radar_path.read_text(encoding="utf-8")
+    veinte_html_path = ROOT / "datos" / "veinte_html.txt"
+    if veinte_html_path.exists():
+        d["veinte_html"] = veinte_html_path.read_text(encoding="utf-8")
     P = d.get("portada", {})
     stats = "".join(
         f'<div class="stat"><div class="stat-v">{esc(s.get("valor"))}</div><div class="stat-l">{esc(s.get("label"))}</div></div>'
@@ -81,7 +86,7 @@ def main():
     veredicto_html = f"""
     <section id="veredicto" class="section">
       <div class="verdict-card">
-        <div class="eyebrow">La respuesta corta</div>
+        <div class="eyebrow">Análisis original con tope $11M · 19-dic-2026</div>
         <h2>{esc(v.get("titulo", ""))}</h2>
         <p class="lead">{esc(v.get("bajada", ""))}</p>
         <div class="verdict-grid">
@@ -364,8 +369,9 @@ def main():
     # ---- TOC ----
     auto_html = d.get("automaticos_html", "")
     radar_html = d.get("radar_html", "")
-    secciones = [("veredicto", "Veredicto"), ("favoritos", "Los 5 favoritos"), ("mercado", "Mercado"), ("avisos", "Avisos"), ("confiabilidad", "Confiabilidad"), ("seguridad", "Seguridad"), ("alternativas", "Alternativas"), ("ampliado", "Más modelos"), ("automaticos", "Automático"), ("costos", "Costos"), ("checklist", "Checklist"), ("fuentes", "Fuentes")]
-    secciones = [(i, t) for i, t in secciones if f'id="{i}"' in (veredicto_html + favoritos_html + chart_html + avisos_html + conf_html + safe_html + alt_html + radar_html + auto_html + cost_html + checklist_html + fuentes_html)]
+    veinte_html = d.get("veinte_html", "")
+    secciones = [("veinte", "Nuevo: $20M"), ("veredicto", "Veredicto $11M"), ("favoritos", "Los 5 favoritos"), ("mercado", "Mercado"), ("avisos", "Avisos"), ("confiabilidad", "Confiabilidad"), ("seguridad", "Seguridad"), ("alternativas", "Alternativas"), ("ampliado", "Más modelos"), ("automaticos", "Automático"), ("costos", "Costos"), ("checklist", "Checklist"), ("fuentes", "Fuentes")]
+    secciones = [(i, t) for i, t in secciones if f'id="{i}"' in (veinte_html + veredicto_html + favoritos_html + chart_html + avisos_html + conf_html + safe_html + alt_html + radar_html + auto_html + cost_html + checklist_html + fuentes_html)]
     toc = "".join(f'<a href="#{i}">{esc(t)}</a>' for i, t in secciones)
 
     doc = f"""<!DOCTYPE html>
@@ -549,6 +555,8 @@ hr.sep {{ border:0; border-top:1px solid var(--line); margin:34px 0 0; }}
 </header>
 <nav class="toc" aria-label="Secciones"><div class="wrap">{toc}</div></nav>
 <main class="wrap">
+{veinte_html}
+<div class="callout callout-light" style="margin-top:28px"><strong>Análisis original con tope $11M (19-dic-2026):</strong> lo que sigue se conserva como referencia y base de comparación. El escenario vigente con el presupuesto ampliado a $20M está arriba, en “Nuevo: $20M”.</div>
 {veredicto_html}
 {favoritos_html}
 {chart_html}
